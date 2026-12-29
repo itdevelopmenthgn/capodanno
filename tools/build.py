@@ -128,7 +128,9 @@ for d in DAYS:
     for m in [m for s in R[k] for m in s["marks"] if m["k"]=="p"]:
         u=URL[m["n"]];pl.append(dict(d=k,e=m["e"],n=m["n"],lat=m["lat"],lng=m["lng"],u=u))
         it+=f'<li><span class="e">{m["e"]}</span><span class="n"><a href="{u}">{html.escape(m["n"])}</a></span><a class="gm" href="{gm(m["lat"],m["lng"])}" rel="noopener">Google Maps ↗</a></li>'
+    if k=='30': it+=f'<li><span class="e">🖼️</span><span class="n"><a href="orte/petersdom.html#museen">Vatikanische Museen (optional)</a></span><a class="gm" href="{gm(41.9065,12.4536)}" rel="noopener">Google Maps ↗</a></li>'
     lst+=f'<div class="card daylist" style="--c:{COL[k]}"><h3><i class="dot"></i>{lab(d)} · {html.escape(d[4])}</h3><ul>{it}</ul></div>'
+pl.append(dict(d="30",e="🖼️",n="Vatikanische Museen (optional)",lat=41.9065,lng=12.4536,u="orte/petersdom.html#museen"))
 for e,n,_,a,b in JOKER: pl.append(dict(d="joker",e=e,n=n+" (Joker)",lat=a,lng=b,u="orte.html#joker"))
 for j in JUWELEN: pl.append(dict(d="juwel",e=j[1],n=j[2],lat=j[7],lng=j[8],u="juwelen.html#"+j[0]))
 btn+='<button class="btn small" type="button" data-day="juwel" aria-pressed="false" style="--c:#c2185b"><i class="dot"></i>💎 Juwelen</button>'
@@ -148,7 +150,7 @@ page("unterwegs.html","Unterwegs – Buon anno, Annika!",f'''<div class="hero"><
 
 # ---------- Start
 week="".join(f'<li><a href="zeitplan.html#tag-{d[0]}"><span class="d">{lab(d)}</span><span class="e">{d[3]}</span><span>{html.escape(d[4])}</span></a></li>' for d in DAYS)
-TODO=[("mette","<strong>Herbst 2027:</strong> Gratis-Ticket für die Christmette im Petersdom anfragen"),("kolo","<strong>Anfang Dezember:</strong> Kolosseum für den 4.1. buchen (<a href='https://colosseo.it/' rel='noopener'>colosseo.it</a>)"),("clem","<strong>Anfang Dezember:</strong> San Clemente, Ausgrabung für den 5.1."),("kuppel","<strong>Dezember:</strong> Kuppel des Petersdoms für den 30.12. prüfen"),("juwel","<strong>Dezember:</strong> 💎 Vicus Caprarius (23.12.) und Casa Praz (5.1.) reservieren"),("prog","<strong>Ab Mitte Dezember:</strong> Programm für Konzert und Parade nachsehen"),("essen","<strong>Dezember:</strong> Restaurant für den 24. und 25.12. reservieren")]
+TODO=[("mette","<strong>Herbst 2027:</strong> Gratis-Ticket für die Christmette im Petersdom anfragen"),("kolo","<strong>Anfang Dezember:</strong> Kolosseum für den 4.1. buchen (<a href='https://colosseo.it/' rel='noopener'>colosseo.it</a>)"),("clem","<strong>Anfang Dezember:</strong> San Clemente, Ausgrabung für den 5.1."),("kuppel","<strong>Dezember:</strong> Kuppel des Petersdoms für den 30.12. prüfen"),("juwel","<strong>Dezember:</strong> 💎 Vicus Caprarius (23.12.) und Casa Praz (5.1.) reservieren"),("museen","<strong>Anfang Dezember, optional:</strong> Vatikanische Museen für den 30.12. nachmittags buchen (<a href='https://www.museivaticani.va/' rel='noopener'>museivaticani.va</a>)"),("prog","<strong>Ab Mitte Dezember:</strong> Programm für Konzert und Parade nachsehen"),("essen","<strong>Dezember:</strong> Restaurant für den 24. und 25.12. reservieren")]
 page("index.html","Buon anno, Annika! – Rom 2027/28",f'''<div class="hero"><p class="kicker">Ciao Annika!</p><h1>Dein Silvester in Rom</h1>
 <p class="lead">Dein letztes Jahr in Italien verdient ein großes Finale: Konzert im Circo Massimo, Neujahrsparade und dazwischen viele stille, schöne Ecken, die kaum jemand kennt. Vom 23. Dezember 2027 bis zum 6. Januar 2028, ganz ohne Stress.</p>
 <div class="card sun"><p class="countdown" id="countdown">23.12.2027</p><p id="countdown-sub" class="muted"></p></div></div>
