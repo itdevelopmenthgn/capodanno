@@ -6,6 +6,7 @@ def U(*a): return "<ul>"+"".join(f"<li>{x}</li>" for x in a)+"</ul>"
 # key, Tag, Monat, Wochentag, Emoji, Titel, Chips, Zeitleiste, Hinweis
 DAYS=[
 ("23","Dez","Do","🎨","Leise ankommen: Jugendstil & Weihnachtsmarkt",["🎨 Galleria Sciarra","🏟️ Stadio di Domiziano","🎄 Navona"],[
+ ("13:30","💎 <a class='pl' href='juwelen.html#vicus'><strong>Vicus Caprarius</strong></a>: die Wasserstadt unter dem Trevi-Brunnen. Vorher reservieren."),
  ("14:30","<a class='pl' href='orte/coppede.html#sciarra'><strong>Galleria Sciarra</strong></a>: ein bemalter Jugendstil-Innenhof, 2 Minuten vom Trevi-Brunnen. Nur werktags offen, ca. 9–18:30 Uhr, deshalb gleich heute."),
  ("15:15","<a class='pl' href='orte/navona.html#sant-ignazio'><strong>Sant’Ignazio</strong></a>: die Kuppel, die gar keine ist."),
  ("16:15","<a class='pl' href='orte/navona.html#stadio'><strong>Stadio di Domiziano</strong></a>: die antiken Reste unter der Piazza Navona. Letzter Einlass meist ca. 18:20 Uhr."),
@@ -15,6 +16,7 @@ DAYS=[
  ("10:00","<a class='pl' href='orte/trastevere.html#largo-argentina'><strong>Largo Argentina</strong></a>: Tempel, Caesar und Katzen."),
  ("10:30","<strong>Campo de’ Fiori</strong> und gleich dahinter der <a class='pl' href='orte/navona.html#biscione'><strong>Passetto del Biscione</strong></a>, ein bemalter Geheimgang."),
  ("11:30","<a class='pl' href='orte/navona.html#caravaggio'><strong>Caravaggio-Runde</strong></a>: San Luigi dei Francesi und Sant’Agostino. Münzen fürs Licht mitnehmen."),
+ ("12:15","💎 <a class='pl' href='juwelen.html#angelica'><strong>Biblioteca Angelica</strong></a>: ein Blick in den barocken Lesesaal neben Sant’Agostino, falls heute offen."),
  ("Nachmittag","<strong>Pause.</strong> Läden und Restaurants schließen heute oft früh, Busse und Metro fahren abends eingeschränkt. Essen vorher einkaufen oder reservieren."),
  ("Abend","<strong>Christmette</strong>: <a class='pl' href='orte/petersdom.html#weihnachten'>Petersdom</a> (kostenloses Ticket, lange vorher anfragen) oder stimmungsvoll in <a class='pl' href='orte/kolosseum.html#aracoeli'>Santa Maria in Aracoeli</a>. Uhrzeiten im Dezember 2027 prüfen.")],
  "Alles zu Fuß in der Altstadt. Gestrichelt: der Weg am Abend nach Aracoeli. Für den Heimweg vorher ein Taxi einplanen."),
@@ -53,7 +55,8 @@ DAYS=[
  ("9:30","<a class='pl' href='orte/petersdom.html'><strong>Petersdom</strong></a>: Pietà, Baldachin, Grotten. Der Abstieg von der Kuppel führt meist direkt hinein."),
  ("11:00","<a class='pl' href='orte/petersdom.html#campo-santo'><strong>Campo Santo Teutonico</strong></a>: der stille deutsche Friedhof hinter der Schweizergarde, nur vormittags."),
  ("12:30","Pizza bianca bei <strong>Il Gianfornaio</strong> in Prati."),
- ("14:00","<a class='pl' href='orte/petersdom.html#engelsburg'><strong>Engelsburg</strong></a>, wenn du noch Kraft hast. Sonst: Mittagsschlaf. Morgen wird es spät.")],
+ ("14:00","<a class='pl' href='orte/petersdom.html#engelsburg'><strong>Engelsburg</strong></a>, wenn du noch Kraft hast. Sonst: Mittagsschlaf. Morgen wird es spät."),
+ ("16:15","💎 <a class='pl' href='juwelen.html#purgatorio'><strong>Museo delle Anime del Purgatorio</strong></a>: Handabdrücke aus dem Jenseits, 10 Minuten von der Engelsburg.")],
  "Ⓜ️ A bis <span class='stop'>Ottaviano</span>. Bewusst nicht am Mittwoch: Dann ist oft Papstaudienz und der Zugang eingeschränkt."),
 ("31","Dez","Fr","🎆","Silvester: Konzert im Circo Massimo",["🎆 Konzert","🌀 Galleria Spada","🥨 Ghetto","😴 Pause"],[
  ("11:00","<a class='pl' href='orte/navona.html#spada'><strong>Galleria Spada</strong></a>: Borrominis Gang, der die Augen austrickst. Silvester-Öffnung vorher prüfen."),
@@ -66,10 +69,12 @@ DAYS=[
  ("Vormittag","Ausschlafen. Ernsthaft."),
  ("11:30","Für Frühaufsteher: <a class='pl' href='silvester.html#tibersprung'><strong>Neujahrssprung in den Tiber</strong></a> von der Ponte Cavour, traditionell um 12 Uhr."),
  ("13:30","<a class='pl' href='orte/borghese.html#popolo'><strong>Santa Maria del Popolo</strong></a> (zwei Caravaggios, falls keine Messe ist) und hinauf zur <strong>Wasseruhr</strong> im Pincio-Park."),
+ ("optional","💎 <a class='pl' href='juwelen.html#andersen'><strong>Casa Museo Andersen</strong></a>: Riesenfiguren nahe der Piazza del Popolo, falls an Neujahr offen."),
  ("14:30","Platz suchen, siehe <a class='pl' href='silvester.html#parade'><strong>Wo stehen?</strong></a>"),
  ("ca. 15:30","🥁 <strong>Rome Parade</strong>: Marching Bands, Cheerleader und Fahnenschwinger, gratis.")],
  "Ⓜ️ A bis <span class='stop'>Flaminio</span>. Danach ist die Station überfüllt: besser 10 Min. bis <span class='stop'>Lepanto</span> laufen."),
 ("2","Jan","So","✨","Gratis-Sonntag: Gartenzimmer & Goldmosaike",["🎟️ Museen meist gratis","🏺 Palazzo Massimo","✨ Santa Prassede"],[
+ ("9:30","💎 <a class='pl' href='juwelen.html#ivo'><strong>Sant’Ivo alla Sapienza</strong></a>: nur sonntagvormittags offen. Lohnt das frühe Aufstehen."),
  ("11:00","<a class='pl' href='orte/massimo.html'><strong>Palazzo Massimo</strong></a>: das gemalte Gartenzimmer der Livia. Am ersten Sonntag im Monat sind staatliche Museen meist gratis."),
  ("13:00","Mittagessen, danach <a class='pl' href='orte/massimo.html#maggiore'><strong>Santa Maria Maggiore</strong></a>."),
  ("15:30","<a class='pl' href='orte/massimo.html#prassede'><strong>Santa Prassede</strong></a>: eine Kapelle ganz aus Goldmosaik. Dann <strong>San Pietro in Vincoli</strong> mit Michelangelos Moses."),
@@ -80,12 +85,14 @@ DAYS=[
  ("11:15","<strong>Porta San Pancrazio</strong> und <strong>Fontanone</strong>, der Brunnen mit Aussicht."),
  ("11:45","<a class='pl' href='orte/gianicolo.html#kanone'><strong>Gianicolo</strong></a>: um Punkt 12 Uhr knallt die Kanone."),
  ("13:00","Hinunter nach <a class='pl' href='orte/trastevere.html#trastevere'><strong>Trastevere</strong></a>: Mittagessen, Santa Maria in Trastevere und die stille <strong>Santa Cecilia</strong>."),
+ ("15:00","💎 <a class='pl' href='juwelen.html#genovesi'><strong>Chiostro dei Genovesi</strong></a>: ein versteckter Garten bei Santa Cecilia. Vorher anrufen."),
  ("16:00","Wer mag: die Unterkirche von <a class='pl' href='orte/trastevere.html#san-crisogono'><strong>San Crisogono</strong></a>.")],
  "🚋 Tram <b>8</b> bis Trastevere/Gianicolense, dann Bus oder zu Fuß bergauf zum Park. Zurück ebenfalls mit der Tram <b>8</b>."),
 ("4","Jan","Di","🏟️","Kolosseum & Forum Romanum",["🎟️ Ticket buchen","🏟️ Kolosseum","🌇 Kapitol"],[
  ("10:00","<a class='pl' href='orte/kolosseum.html'><strong>Kolosseum</strong></a>: Zeitfenster vorher online buchen."),
  ("11:30","<strong>Palatin und Forum Romanum</strong> mit demselben Ticket. Im Winter ist um 15:30 Uhr letzter Einlass."),
- ("15:00","Kaffee, dann hinauf aufs Kapitol."),
+ ("14:30","Kaffeepause."),
+ ("15:30","💎 <a class='pl' href='juwelen.html#presepe'><strong>Krippe in Santi Cosma e Damiano</strong></a>: ganz Neapel im Kleinformat, direkt am Forum."),
  ("16:30","<a class='pl' href='orte/kolosseum.html#kapitol'><strong>Kapitol-Terrasse</strong></a>: das Forum im Abendlicht, gratis.")],
  "Ⓜ️ B bis <span class='stop'>Colosseo</span>."),
 ("5","Jan","Mi","🤫","Der geheime Celio & die Nacht der Befana",["⭕ Santo Stefano Rotondo","🤫 Santi Quattro","🧹 Befana-Nacht"],[
@@ -93,6 +100,8 @@ DAYS=[
  ("10:45","<a class='pl' href='orte/celio.html#quattro'><strong>Santi Quattro Coronati</strong></a>: Klosterfestung mit verstecktem Kreuzgang, mittwochvormittags meist bis ca. 11:45 Uhr offen."),
  ("12:00","<a class='pl' href='orte/celio.html#stefano'><strong>Santo Stefano Rotondo</strong></a>: eine Kirche ohne Ecken, im Winter ca. 10–13 und 14–17 Uhr."),
  ("13:00","Durch die <strong>Villa Celimontana</strong> und lange Mittagspause."),
+ ("14:30","💎 <a class='pl' href='juwelen.html#caseromane'><strong>Case Romane del Celio</strong></a>: bemalte Zimmer unter einer Kirche."),
+ ("16:30","💎 <a class='pl' href='juwelen.html#praz'><strong>Casa Museo Mario Praz</strong></a>: Wohnung eines Sammlers, 3 Minuten von der Piazza Navona. Reservieren."),
  ("18:00","<a class='pl' href='orte/navona.html#befana'><strong>Piazza Navona</strong></a>: am Vorabend von Epiphanias ist hier am meisten los.")],
  "Ⓜ️ B bis <span class='stop'>Colosseo</span>. Gestrichelt: der Weg am Abend vom Bus <span class='stop'>Argentina</span> zur Piazza."),
 ("6","Jan","Do","🧹","Befana, Heilige Drei Könige & Arrivederci",["👑 Festzug","🧹 Befana","🪙 Münze werfen"],[
@@ -189,3 +198,18 @@ JOKER=[("🌅","Parco degli Acquedotti","Antike Wasserleitungen im offenen Feld,
 ("🏘️","Garbatella","Gartenstadt der 1920er-Jahre mit Innenhöfen, Wäscheleinen und Trattorien. Passt zum 29.12.",41.8622,12.48216),
 ("🎨","Villa Farnesina","Raffaels Fresken in einer Villa in Trastevere, meist nur vormittags.",41.89363,12.46733),
 ("🕳️","Basilica di Porta Maggiore","Rätselhafte unterirdische Basilika mit weißem Stuck. Nur mit Führung und zuletzt wegen Arbeiten gesperrt: vorher nachfragen.",41.8915,12.5153)]
+
+# Juwelen: id, emoji, name, untertitel, tag, html, praktisch, lat, lng, farbe, link, linkname
+JUWELEN=[
+("vicus","💧","Vicus Caprarius","Die Wasserstadt unter dem Trevi-Brunnen","23","Oben schieben sich die Selfie-Sticks, ein paar Meter tiefer ist es still und tropft. Unter einem ehemaligen Kino liegen ein römisches Wohnhaus und ein <strong>antiker Wasserspeicher</strong>, in dem noch immer klares Wasser steht. Es kommt von derselben Leitung, der Aqua Virgo, die auch den Trevi-Brunnen speist.","Di–So ca. 11–17 Uhr. Am Wochenende und an Feiertagen nur mit Reservierung, sonst dringend empfohlen. Vicolo del Puttarello 25.",41.9004,12.48415,"tiber","https://www.turismoroma.it/en/places/archaeological-area-vicus-caprarius-city-water","Turismo Roma"),
+("angelica","📚","Biblioteca Angelica","Harry Potter lässt grüßen","24","Direkt neben der Kirche Sant’Agostino. Du gehst durch eine unscheinbare Tür und stehst vor einem barocken Lesesaal, in dem sich die Bücher bis unter die Decke stapeln. Seit 1604 darf hier jeder lesen, damit ist sie eine der ältesten öffentlichen Bibliotheken Europas.","Mo–Fr ca. 9–13:30 Uhr, gratis. Du darfst vom Eingangsbereich in den Saal schauen, bitte flüstern. Am 24.12. vielleicht zu: vorher anfragen, sonst an einem anderen Werktag.",41.90064,12.47455,"terra","https://bibliotecaangelica.cultura.gov.it/en/library-services/distribution-and-reading/","Biblioteca Angelica"),
+("purgatorio","👻","Museo delle Anime del Purgatorio","Das wohl seltsamste Mini-Museum Roms","30","In der Sakristei einer neugotischen Kirche am Tiber, die wie ein kleiner Mailänder Dom aussieht, hängen <strong>Gebetbücher, Stoffe und Bretter mit eingebrannten Handabdrücken</strong>. Verstorbene sollen sie hinterlassen haben, um aus dem Fegefeuer um Gebete zu bitten. Glauben muss man es nicht, gruseln darf man sich.","Quellen nennen etwa 8–11 und 16–19 Uhr, die Zeiten schwanken: vorher anrufen (+39 06 68806517). Kirche Sacro Cuore del Suffragio, Lungotevere Prati 12.",41.9042,12.4725,"rosa","https://turismoroma.it/en/places/museo-delle-anime-del-purgatorio","Turismo Roma"),
+("andersen","🗿","Casa Museo Hendrik Andersen","Riesen im Wohnzimmer","1","Der norwegisch-amerikanische Bildhauer träumte von einer idealen Weltstadt und füllte sein Haus mit <strong>überlebensgroßen Figuren</strong> dafür. Gebaut wurde die Stadt nie, die Riesen stehen noch da. Nur ein paar Minuten nördlich der Piazza del Popolo.","Di–So ca. 9:30–19:30 Uhr. Am 1.1.2026 gab es eine Sonderöffnung, ob das 2028 wieder so ist, bitte prüfen. Via P. S. Mancini 20.",41.91413,12.47272,"sun","https://cultura.gov.it/luogo/casa-museo-hendrik-christian-andersen","Kulturministerium"),
+("ivo","🌀","Sant’Ivo alla Sapienza","Eine Kirche mit Schneckenhaus","2","Borrominis Meisterwerk versteckt sich in einem Innenhof: innen ein Stern aus Kurven, ganz in Weiß, obendrauf ein <strong>Turm, der sich wie ein Schneckenhaus in den Himmel dreht</strong>. Nach einer Restaurierung ist sie wieder zugänglich.","Meist <strong>nur sonntagvormittags</strong>, je nach Quelle 9–11 oder 9–12 Uhr. Also am 2.1. vor dem Palazzo Massimo oder am 26.12. Eingang sonntags: Via del Teatro Valle 33.",41.89819,12.47488,"pino","https://www.turismoroma.it/en/places/church-santivo-alla-sapienza","Turismo Roma"),
+("genovesi","🍊","Chiostro dei Genovesi","Ein Kreuzgang voller Zitrusbäume","3","Hinter einer schlichten Tür in Trastevere liegt ein <strong>Kreuzgang aus dem 15. Jahrhundert</strong> mit achteckigen Säulen, Brunnen und Garten. Früher war hier ein Hospital für Seeleute aus Genua. Nur ein paar Schritte von Santa Cecilia.","Keine festen Öffnungszeiten: vorher anrufen (+39 06 5812416). Via Anicia 12.",41.88744,12.47527,"sun","https://turismoroma.it/en/places/church-and-cloister-san-giovanni-battista-dei-genovesi","Turismo Roma"),
+("presepe","🎄","Krippe in Santi Cosma e Damiano","Neapel im Kleinformat, neben dem Forum","4","Tausende laufen auf der Via dei Fori Imperiali vorbei. Drinnen steht eine <strong>neapolitanische Krippe nach Art des 18. Jahrhunderts</strong>: Zwischen Ruinen und Marktständen muss man das Jesuskind fast suchen. In der Kirche selbst leuchtet ein Mosaik aus dem 6. Jahrhundert.","Laut Turismo Roma täglich 10–13 und 15–18 Uhr, das ganze Jahr. Passt genau zwischen Forum und Kapitol.",41.8921,12.4867,"terra","https://www.turismoroma.it/en/places/basilica-ss-cosma-and-damiano","Turismo Roma"),
+("caseromane","🏠","Case Romane del Celio","Bemalte Zimmer unter einer Kirche","5","Unter der Basilika Santi Giovanni e Paolo liegen mehr als 20 Räume römischer Häuser, mit <strong>Fresken von Göttern, Pfauen und Weinranken</strong>. Schon der Weg dorthin, der Clivo di Scauro mit seinen Bögen, ist ein kleines Juwel.","Ca. 10–16 Uhr, dienstags und donnerstags meist zu. Mittwoch, der 5.1., passt also. Eintritt zuletzt ca. 8 €.",41.88641,12.49188,"pino","https://turismoroma.it/it/node/1127","Turismo Roma"),
+("praz","🕯️","Casa Museo Mario Praz","Zu Besuch bei einem Sammler","5","Eine Wohnung, als wäre der Hausherr nur kurz Zigaretten holen: Der Literaturprofessor <strong>Mario Praz</strong> sammelte Möbel, Wachsbilder, Puppenstuben und Spiegel aus der Zeit um 1800. Nur kleine Gruppen dürfen hinein. Drei Minuten von der Piazza Navona.","Täglich außer Dienstag, ca. 9–19 Uhr, Führung ca. 45 Min., höchstens 12 Personen: am besten reservieren (+39 06 6861089). Via Zanardelli 1.",41.90173,12.47199,"tiber","https://www.turismoroma.it/it/luoghi/casa-museo-mario-praz","Turismo Roma"),
+("civette","🦉","Casina delle Civette","Das Haus der Eulen","","Ein Prinz zog um 1920 aus seinem Palast in ein Hexenhäuschen im Park. Überall sind <strong>Eulen, Schwalben und Pfauen aus buntem Glas</strong>, dazu Türmchen und schiefe Dächer. Der Park Villa Torlonia ist gratis.","Di–So 9–19 Uhr, am 24. und 31.12. zuletzt nur bis 14 Uhr. Gute Alternative zur Engelsburg am 30.12., oder am Gratis-Sonntag 2.1. Via Nomentana 70.",41.91431,12.51292,"rosa","https://museivillatorlonia.it/en/informazioni_pratiche/orari_e_indirizzi","Villa Torlonia"),
+("isola","⚱️","Necropoli di Porto","Eine Straße aus Gräbern","","Für echte Entdeckerinnen: eine römische Gräberstraße unter Pinien, fast ohne Besucher. Kleine <strong>Grabhäuser mit Terrakotta-Bildern</strong> zeigen, was die Leute von Beruf waren, von der Hebamme bis zum Schmied. Liegt auf der Isola Sacra zwischen Ostia und Fiumicino.","Di–So ca. 10:30–16:30 Uhr. Mit Bus oder Taxi ab Ostia, zusammen mit Ostia Antica wird es ein langer Tag.",41.7698,12.26323,"pino","https://ostiaantica.cultura.gov.it/en/info/necropolis-of-porto-isola-sacra/","Parco di Ostia antica"),
+]

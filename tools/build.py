@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """Baut alle Seiten: python3 tools/build.py"""
 import json,os,re,html,datetime as dt
-from inhalt import DAYS,PLACES,JOKER,lupa,P,U
+from inhalt import DAYS,PLACES,JOKER,JUWELEN,lupa,P,U
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
 R=json.load(open("tools/routen.json"))
-V="1"
+V="2"
 COL=dict(zip([d[0] for d in DAYS],["#e4572e","#8e44ad","#c0392b","#3e8e5a","#d6457f","#b9770e","#16a085","#2f7da8","#1f2a44","#d4a017","#7d3c98","#27ae60","#d35400","#148f77","#5b4a9c"]))
-NAV=[("index.html","Start"),("zeitplan.html","Tagesplan"),("silvester.html","Silvester & Neujahr"),("orte.html","Orte"),("karte.html","Karte"),("unterwegs.html","Unterwegs")]
+NAV=[("index.html","Start"),("zeitplan.html","Tagesplan"),("silvester.html","Silvester & Neujahr"),("orte.html","Orte"),("juwelen.html","💎 Juwelen"),("karte.html","Karte"),("unterwegs.html","Unterwegs")]
 def lab(d): return f"{d[2]} {int(d[0])}.{'12' if d[1]=='Dez' else '1'}."
 def page(f,title,body,desc,leaf=False,extra=""):
     pre="../" if "/" in f else ""
@@ -56,13 +56,13 @@ for k,mo,wd,e,t,ch,tl,rt in DAYS:
     km=sum(s["km"] for s in R[k])
     days+=f'''<details class="day{' hl' if k in('31','1') else ''}" id="tag-{k}"><summary><span class="stamp"><b>{k}</b>{mo} · {wd}</span><span class="day-title"><h3>{e} {html.escape(t)}</h3><ul class="chips">{chips}</ul></span></summary>
 <div class="day-body"><ul class="timeline">{li}</ul>
-<figure class="daymap-wrap"><div class="daymap" data-day="{k}" role="region" aria-label="Routenkarte"></div><figcaption class="hint">🚶 Fußweg ca. {str(round(km,1)).replace('.',',')} km · Zahlen = Reihenfolge. Bus- und Bahnfahrten sind nicht eingezeichnet.</figcaption></figure>
+<figure class="daymap-wrap"><div class="daymap" data-day="{k}" role="region" aria-label="Routenkarte"></div><figcaption class="hint">🚶 Fußweg ca. {str(round(km,1)).replace('.',',')} km · Zahlen = Reihenfolge. Bus- und Bahnfahrten sowie 💎-Extras sind nicht eingezeichnet.</figcaption></figure>
 <div class="route"><p>{rt}</p></div>
 <div class="more"><a class="btn small primary" href="{gmaps(k)}" target="_blank" rel="noopener">🗺️ Route in Google Maps</a></div></div></details>
 '''
 DC=f'<script>window.DAYCOL={json.dumps(COL)};</script>'
 page("zeitplan.html","Tagesplan – Buon anno, Annika!",f'''<div class="hero"><p class="kicker">Piano piano</p><h1>Tagesplan</h1>
-<p class="lead">15 Tage, pro Tag nur zwei bis vier Ziele. Alles ist auf die Wochentage und Feiertage abgestimmt, aber nichts ist Pflicht: Die Uhrzeiten sind Vorschläge. Tippe auf einen Tag, dann klappt er mit Karte auf.</p>
+<p class="lead">15 Tage, pro Tag ein paar schöne Ziele und viel Luft. 💎 markiert freiwillige Extras. Alles ist auf die Wochentage und Feiertage abgestimmt, aber nichts ist Pflicht: Die Uhrzeiten sind Vorschläge. Tippe auf einen Tag, dann klappt er mit Karte auf.</p>
 <p><button class="btn small" type="button" data-open-all="1" data-target="details.day">Alle aufklappen</button> <button class="btn small" type="button" data-open-all="0" data-target="details.day">Alle zuklappen</button> <a class="btn small primary" href="annika-rom.ics">📅 Kalender laden</a></p></div>
 <section class="days">{days}</section>
 <section><h2>🔁 Tage tauschen</h2><div class="card sun">{U("<strong>Fest sind nur</strong> der 25.12., 31.12., 1.1. und 6.1.","<strong>Ostia</strong> nicht auf Montag oder den 2.1. legen: Dann ist das Museum zu.","<strong>Petersdom-Kuppel</strong> lieber nicht am Mittwochvormittag.","<strong>Galleria Sciarra</strong> nur Montag bis Freitag.","<strong>Regen?</strong> Palazzo Massimo, Centrale Montemartini und die Kirchen sind trocken.")}</div></section>''',
@@ -108,6 +108,17 @@ page("orte.html","Orte – Buon anno, Annika!",f'''<div class="hero"><p class="k
 <section><h2>🏛 Klassiker mit Extras</h2><div class="tiles">{"".join(tile(k) for k in PLACES if k not in SECRET)}</div></section>
 <section id="joker"><h2>🃏 Joker für freie Stunden</h2><p>Kein Muss, nur falls ein Tag noch Platz hat.</p><div class="grid">{"".join(f'<div class="card"><h3>{e} {n}</h3><p>{d} <a href="{gm(a,b)}" target="_blank" rel="noopener">📍 Karte</a></p></div>' for e,n,d,a,b in JOKER)}</div></section>''',"Klassiker und Geheimtipps in Rom")
 
+# ---------- Juwelen
+def jw(j):
+    i,e,n,u,d,t,p,a,b,f,l,ln=j
+    day=next((x for x in DAYS if x[0]==d),None)
+    plan=f'<a class="btn small primary" href="zeitplan.html#tag-{d}">🗓 {lab(day)} im Plan</a> ' if day else ""
+    return f'''<div class="card {f if f!="rosa" else ""}" id="{i}"><h3>{e} {n}</h3><p class="kicker">{u}</p><p>{t}</p><p class="hint">🕘 {p}</p><p class="more">{plan}<a class="btn small" href="{gm(a,b)}" target="_blank" rel="noopener">📍 Karte</a> <a class="btn small" href="{l}" rel="noopener">🔗 {ln}</a></p></div>'''
+page("juwelen.html","Juwelen – Buon anno, Annika!",f'''<div class="hero"><p class="kicker">Psst, nicht weitersagen</p><h1>💎 Verborgene Juwelen</h1><p class="lead">Elf Orte, an denen die meisten vorbeilaufen: unter der Erde, hinter Klostertüren oder in fremden Wohnungen. Neun davon stehen schon im Tagesplan, alle sind freiwillig.</p><p><a class="btn small primary" href="karte.html#juwel">🗺 Alle Juwelen auf der Karte</a></p></div>
+<div class="infobox"><strong>☎️ Klein heißt auch: eigenwillig.</strong> Solche Orte ändern ihre Zeiten gern, besonders an den Feiertagen. Ein kurzer Anruf vorher erspart dir verschlossene Türen.</div>
+<section><div class="grid two">{"".join(jw(j) for j in JUWELEN)}</div>{lupa("Wer nur die großen Sachen sieht, war in Rom. Wer an eine Klostertür klopft, war bei Rom zu Besuch.")}</section>
+<section><h2>Noch mehr Stille</h2><p>Auch diese Seiten zeigen Ecken abseits der Massen: <a href="orte/celio.html">der Celio</a>, <a href="orte/coppede.html">Coppedè & Galleria Sciarra</a>, <a href="orte/appia.html">Via Appia Antica</a> und die <a href="orte.html#joker">Joker</a>.</p></section>''',"Selten besuchte Orte in Rom")
+
 # ---------- Karte
 URL={"Trevi-Brunnen":"zeitplan.html#tag-6","Galleria Sciarra":"orte/coppede.html#sciarra","Sant’Ignazio":"orte/navona.html#sant-ignazio","Stadio di Domiziano":"orte/navona.html#stadio","Piazza Navona":"orte/navona.html","Largo Argentina":"orte/trastevere.html#largo-argentina","Campo de’ Fiori":"orte/navona.html#biscione","Passetto del Biscione":"orte/navona.html#biscione","San Luigi dei Francesi":"orte/navona.html#caravaggio","Sant’Agostino":"orte/navona.html#caravaggio","Pantheon":"zeitplan.html#tag-24","Santa Maria in Aracoeli":"orte/kolosseum.html#aracoeli","Petersplatz":"orte/petersdom.html#weihnachten","Via della Conciliazione":"silvester.html#befana","Engelsbrücke":"orte/petersdom.html#engelsburg","Domine Quo Vadis":"orte/appia.html#quo-vadis","San Sebastiano":"orte/appia.html","Circo di Massenzio":"orte/appia.html#massenzio","Cecilia Metella":"orte/appia.html#metella","Capo di Bove":"orte/appia.html#weiter","Quartiere Coppedè":"orte/coppede.html","Santa Maria della Vittoria":"orte/coppede.html#vittoria","San Carlino":"orte/coppede.html#vittoria","Kapuzinergruft":"orte/coppede.html#kapuziner","Theater":"orte/ostia.html#stadt","Museo Ostiense":"orte/ostia.html#museo","Synagoge":"orte/ostia.html#synagoge","Centrale Montemartini":"orte/aventin.html#montemartini","Cestius-Pyramide":"orte/ostia.html#piramide","Mercato di Testaccio":"orte/aventin.html#testaccio","Schlüsselloch":"orte/aventin.html#schluesselloch","Orangengarten":"orte/aventin.html#schluesselloch","Bocca della Verità":"orte/aventin.html#bocca","Petersdom & Kuppel":"orte/petersdom.html#kuppel","Il Gianfornaio":"orte/petersdom.html#engelsburg","Engelsburg":"orte/petersdom.html#engelsburg","Galleria Spada":"orte/navona.html#spada","Schildkrötenbrunnen":"orte/trastevere.html#ghetto","Portico d’Ottavia":"orte/trastevere.html#ghetto","Tiberinsel":"orte/trastevere.html#tiberinsel","Circo Massimo":"silvester.html#konzert","Ponte Cavour":"silvester.html#tibersprung","Ara Pacis":"zeitplan.html#tag-1","Santa Maria del Popolo":"orte/borghese.html#popolo","Wasseruhr im Pincio":"orte/borghese.html#pincio","Pincio-Terrasse":"silvester.html#parade","Palazzo Massimo":"orte/massimo.html","Santa Maria Maggiore":"orte/massimo.html#maggiore","Santa Prassede":"orte/massimo.html#prassede","San Pietro in Vincoli":"orte/massimo.html#vincoli","Monti":"orte/massimo.html#monti","Villa Doria Pamphilj":"orte/gianicolo.html#pamphilj","Porta San Pancrazio":"orte/gianicolo.html#aussicht","Fontanone":"orte/gianicolo.html#aussicht","Gianicolo-Kanone":"orte/gianicolo.html#kanone","Santa Maria in Trastevere":"orte/trastevere.html#trastevere","Santa Cecilia":"orte/trastevere.html#trastevere","Kolosseum":"orte/kolosseum.html","Forum Romanum":"orte/kolosseum.html#forum","Kapitol-Terrasse":"orte/kolosseum.html#kapitol","San Clemente":"orte/kolosseum.html#san-clemente","Santi Quattro Coronati":"orte/celio.html#quattro","Santo Stefano Rotondo":"orte/celio.html#stefano","Villa Celimontana":"orte/celio.html#celimontana"}
 pl=[];lst="";btn='<button class="btn small" type="button" data-day="all" aria-pressed="true">Alle (Stadt)</button>'
@@ -119,11 +130,13 @@ for d in DAYS:
         it+=f'<li><span class="e">{m["e"]}</span><span class="n"><a href="{u}">{html.escape(m["n"])}</a></span><a class="gm" href="{gm(m["lat"],m["lng"])}" rel="noopener">Google Maps ↗</a></li>'
     lst+=f'<div class="card daylist" style="--c:{COL[k]}"><h3><i class="dot"></i>{lab(d)} · {html.escape(d[4])}</h3><ul>{it}</ul></div>'
 for e,n,_,a,b in JOKER: pl.append(dict(d="joker",e=e,n=n+" (Joker)",lat=a,lng=b,u="orte.html#joker"))
+for j in JUWELEN: pl.append(dict(d="juwel",e=j[1],n=j[2],lat=j[7],lng=j[8],u="juwelen.html#"+j[0]))
+btn+='<button class="btn small" type="button" data-day="juwel" aria-pressed="false" style="--c:#c2185b"><i class="dot"></i>💎 Juwelen</button>'
 btn+='<button class="btn small" type="button" data-day="joker" aria-pressed="false" style="--c:#777"><i class="dot"></i>🃏 Joker</button>'
 page("karte.html","Karte – Buon anno, Annika!",f'''<div class="hero"><p class="kicker">Wo war das nochmal?</p><h1>Karte</h1><p class="lead">Alle Ziele, farbig nach Tagen. Tippe auf einen Tag, dann bleiben nur seine Orte übrig.</p></div>
 <div class="map-tools" role="group" aria-label="Tag auswählen">{btn}</div><div id="map" class="map" role="region" aria-label="Karte"></div><p class="hint">Ostia Antica liegt außerhalb und erscheint bei „Di 28.12.“.</p>
 <section><h2>Alle Orte nach Tagen</h2><div class="grid">{lst}</div></section>
-<script id="places" type="application/json">{json.dumps(pl,ensure_ascii=False)}</script>''',"Karte aller Ziele",True,f'<script>window.DAYCOL={json.dumps({**COL,"joker":"#777777"})};</script><script src="karte.js?v={V}"></script>')
+<script id="places" type="application/json">{json.dumps(pl,ensure_ascii=False)}</script>''',"Karte aller Ziele",True,f'<script>window.DAYCOL={json.dumps({**COL,"joker":"#777777","juwel":"#c2185b"})};</script><script src="karte.js?v={V}"></script>')
 
 # ---------- Unterwegs
 page("unterwegs.html","Unterwegs – Buon anno, Annika!",f'''<div class="hero"><p class="kicker">Gut zu wissen</p><h1>Unterwegs</h1><p class="lead">Tickets, Feiertage, Wetter und was du vorher buchen solltest.</p></div>
@@ -135,11 +148,11 @@ page("unterwegs.html","Unterwegs – Buon anno, Annika!",f'''<div class="hero"><
 
 # ---------- Start
 week="".join(f'<li><a href="zeitplan.html#tag-{d[0]}"><span class="d">{lab(d)}</span><span class="e">{d[3]}</span><span>{html.escape(d[4])}</span></a></li>' for d in DAYS)
-TODO=[("mette","<strong>Herbst 2027:</strong> Gratis-Ticket für die Christmette im Petersdom anfragen"),("kolo","<strong>Anfang Dezember:</strong> Kolosseum für den 4.1. buchen (<a href='https://colosseo.it/' rel='noopener'>colosseo.it</a>)"),("clem","<strong>Anfang Dezember:</strong> San Clemente, Ausgrabung für den 5.1."),("kuppel","<strong>Dezember:</strong> Kuppel des Petersdoms für den 30.12. prüfen"),("prog","<strong>Ab Mitte Dezember:</strong> Programm für Konzert und Parade nachsehen"),("essen","<strong>Dezember:</strong> Restaurant für den 24. und 25.12. reservieren")]
+TODO=[("mette","<strong>Herbst 2027:</strong> Gratis-Ticket für die Christmette im Petersdom anfragen"),("kolo","<strong>Anfang Dezember:</strong> Kolosseum für den 4.1. buchen (<a href='https://colosseo.it/' rel='noopener'>colosseo.it</a>)"),("clem","<strong>Anfang Dezember:</strong> San Clemente, Ausgrabung für den 5.1."),("kuppel","<strong>Dezember:</strong> Kuppel des Petersdoms für den 30.12. prüfen"),("juwel","<strong>Dezember:</strong> 💎 Vicus Caprarius (23.12.) und Casa Praz (5.1.) reservieren"),("prog","<strong>Ab Mitte Dezember:</strong> Programm für Konzert und Parade nachsehen"),("essen","<strong>Dezember:</strong> Restaurant für den 24. und 25.12. reservieren")]
 page("index.html","Buon anno, Annika! – Rom 2027/28",f'''<div class="hero"><p class="kicker">Ciao Annika!</p><h1>Dein Silvester in Rom</h1>
 <p class="lead">Dein letztes Jahr in Italien verdient ein großes Finale: Konzert im Circo Massimo, Neujahrsparade und dazwischen viele stille, schöne Ecken, die kaum jemand kennt. Vom 23. Dezember 2027 bis zum 6. Januar 2028, ganz ohne Stress.</p>
 <div class="card sun"><p class="countdown" id="countdown">23.12.2027</p><p id="countdown-sub" class="muted"></p></div></div>
-<section><div class="tiles"><a class="tile terra" href="silvester.html#konzert"><span class="ico">🎆</span><h3>Konzert im Circo Massimo</h3><p>Mitternacht mit ganz Rom, gratis und unter freiem Himmel.</p><span class="when">Fr 31.12. · ca. 21 Uhr</span></a><a class="tile sun" href="silvester.html#parade"><span class="ico">🥁</span><h3>Neujahrsparade</h3><p>Marching Bands und Cheerleader rund um die Piazza del Popolo.</p><span class="when">Sa 1.1. · ca. 15:30 Uhr</span></a><a class="tile pino" href="orte.html"><span class="ico">🤫</span><h3>Unbekannte Ecken</h3><p>Märchenviertel, Götter im Kraftwerk, ein Kloster mit Klingel.</p><span class="when">Alle Orte</span></a></div></section>
+<section><div class="tiles"><a class="tile terra" href="silvester.html#konzert"><span class="ico">🎆</span><h3>Konzert im Circo Massimo</h3><p>Mitternacht mit ganz Rom, gratis und unter freiem Himmel.</p><span class="when">Fr 31.12. · ca. 21 Uhr</span></a><a class="tile sun" href="silvester.html#parade"><span class="ico">🥁</span><h3>Neujahrsparade</h3><p>Marching Bands und Cheerleader rund um die Piazza del Popolo.</p><span class="when">Sa 1.1. · ca. 15:30 Uhr</span></a><a class="tile pino" href="juwelen.html"><span class="ico">💎</span><h3>Verborgene Juwelen</h3><p>Eine Wasserstadt unter dem Trevi-Brunnen, ein Eulenhaus, Handabdrücke aus dem Jenseits.</p><span class="when">11 Geheimtipps</span></a></div></section>
 <section><h2>Die 15 Tage auf einen Blick</h2><ul class="week">{week}</ul></section>
 <section><h2>✨ Neu und besonders</h2><div class="grid"><div class="card tiber"><h3>🧗 Petersdom-Kuppel</h3><p>551 Stufen bis zum besten Blick über Rom. <a href="orte/petersdom.html#kuppel">So klappt es</a></p></div><div class="card terra"><h3>🏟️ Stadio di Domiziano</h3><p>Die Arena unter der Piazza Navona. <a href="orte/navona.html#stadio">Hinuntersteigen</a></p></div><div class="card sun"><h3>🏺 Museo Ostiense</h3><p>Das Museum in Ostia Antica ist neu gestaltet und wieder offen. <a href="orte/ostia.html#museo">Alles dazu</a></p></div></div></section>
 <section><h2>✅ Vorher erledigen</h2><div class="card pino" id="vorher"><ul class="todo">{"".join(f'<li><label><input type="checkbox" data-id="{i}"><span>{t}</span></label></li>' for i,t in TODO)}</ul><p class="hint"><span data-count-for="vorher" data-label="erledigt"></span></p></div></section>''',"Ein Rom-Reiseführer für den Jahreswechsel 2027/28")

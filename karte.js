@@ -43,6 +43,6 @@
   });
 
   // Direkt zu einem Tag springen: karte.html#tag-28
-  var m = location.hash.match(/^#tag-(\d+)$/);
-  show(m ? m[1] : "all");
+  var m = location.hash.match(/^#(?:tag-(\d+)|(juwel|joker))$/);
+  show(m ? m[1] || m[2] : "all");
 })();

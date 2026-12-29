@@ -404,3 +404,5 @@ section:target, li:target, h3:target, .card:target { background: var(--sun-soft)
 
 .week .d { white-space: nowrap; min-width: 5.2em; }
 section > h3 { margin-top: 1.4em; }
+
+#juwelen, .card:target { outline: 3px solid var(--sun); }

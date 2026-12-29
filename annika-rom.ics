@@ -9,12 +9,14 @@ DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:🎨 Leise ankommen: Jugendstil & Weihnachtsmarkt
-DESCRIPTION:14:30: Galleria Sciarra: ein bemalter Jugendstil-Innenhof\, 2
-  Minuten vom Trevi-Brunnen. Nur werktags offen\, ca. 9–18:30 Uhr\, des
- halb gleich heute.\n15:15: Sant’Ignazio: die Kuppel\, die gar keine is
- t.\n16:15: Stadio di Domiziano: die antiken Reste unter der Piazza Navon
- a. Letzter Einlass meist ca. 18:20 Uhr.\n17:30: Weihnachtsmarkt Piazza N
- avona: erst unten das Stadion\, jetzt oben die Lichter.
+DESCRIPTION:13:30: 💎 Vicus Caprarius: die Wasserstadt unter dem Trevi-
+ Brunnen. Vorher reservieren.\n14:30: Galleria Sciarra: ein bemalter Juge
+ ndstil-Innenhof\, 2 Minuten vom Trevi-Brunnen. Nur werktags offen\, ca. 
+ 9–18:30 Uhr\, deshalb gleich heute.\n15:15: Sant’Ignazio: die Kuppel
+ \, die gar keine ist.\n16:15: Stadio di Domiziano: die antiken Reste unt
+ er der Piazza Navona. Letzter Einlass meist ca. 18:20 Uhr.\n17:30: Weihn
+ achtsmarkt Piazza Navona: erst unten das Stadion\, jetzt oben die Lichte
+ r.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -26,12 +28,13 @@ SUMMARY:🕯️ Heiligabend: Markt\, Caravaggio & Christmette
 DESCRIPTION:10:00: Largo Argentina: Tempel\, Caesar und Katzen.\n10:30: C
  ampo de’ Fiori und gleich dahinter der Passetto del Biscione\, ein bem
  alter Geheimgang.\n11:30: Caravaggio-Runde: San Luigi dei Francesi und S
- ant’Agostino. Münzen fürs Licht mitnehmen.\nNachmittag: Pause. Läde
- n und Restaurants schließen heute oft früh\, Busse und Metro fahren ab
- ends eingeschränkt. Essen vorher einkaufen oder reservieren.\nAbend: Ch
- ristmette: Petersdom (kostenloses Ticket\, lange vorher anfragen) oder s
- timmungsvoll in Santa Maria in Aracoeli. Uhrzeiten im Dezember 2027 prü
- fen.
+ ant’Agostino. Münzen fürs Licht mitnehmen.\n12:15: 💎 Biblioteca A
+ ngelica: ein Blick in den barocken Lesesaal neben Sant’Agostino\, fall
+ s heute offen.\nNachmittag: Pause. Läden und Restaurants schließen heu
+ te oft früh\, Busse und Metro fahren abends eingeschränkt. Essen vorhe
+ r einkaufen oder reservieren.\nAbend: Christmette: Petersdom (kostenlose
+ s Ticket\, lange vorher anfragen) oder stimmungsvoll in Santa Maria in A
+ racoeli. Uhrzeiten im Dezember 2027 prüfen.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -115,7 +118,9 @@ DESCRIPTION:7:30: Kuppel des Petersdoms: morgens ist es am leersten. Zu F
  t direkt hinein.\n11:00: Campo Santo Teutonico: der stille deutsche Frie
  dhof hinter der Schweizergarde\, nur vormittags.\n12:30: Pizza bianca be
  i Il Gianfornaio in Prati.\n14:00: Engelsburg\, wenn du noch Kraft hast.
-  Sonst: Mittagsschlaf. Morgen wird es spät.
+  Sonst: Mittagsschlaf. Morgen wird es spät.\n16:15: 💎 Museo delle An
+ ime del Purgatorio: Handabdrücke aus dem Jenseits\, 10 Minuten von der 
+ Engelsburg.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -142,9 +147,10 @@ SUMMARY:🥁 Neujahrsparade: Rome Parade
 DESCRIPTION:Vormittag: Ausschlafen. Ernsthaft.\n11:30: Für Frühaufstehe
  r: Neujahrssprung in den Tiber von der Ponte Cavour\, traditionell um 12
   Uhr.\n13:30: Santa Maria del Popolo (zwei Caravaggios\, falls keine Mes
- se ist) und hinauf zur Wasseruhr im Pincio-Park.\n14:30: Platz suchen\, 
- siehe Wo stehen?\nca. 15:30: 🥁 Rome Parade: Marching Bands\, Cheerlea
- der und Fahnenschwinger\, gratis.
+ se ist) und hinauf zur Wasseruhr im Pincio-Park.\noptional: 💎 Casa Mu
+ seo Andersen: Riesenfiguren nahe der Piazza del Popolo\, falls an Neujah
+ r offen.\n14:30: Platz suchen\, siehe Wo stehen?\nca. 15:30: 🥁 Rome P
+ arade: Marching Bands\, Cheerleader und Fahnenschwinger\, gratis.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -153,11 +159,12 @@ DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20280102
 DTEND;VALUE=DATE:20280103
 SUMMARY:✨ Gratis-Sonntag: Gartenzimmer & Goldmosaike
-DESCRIPTION:11:00: Palazzo Massimo: das gemalte Gartenzimmer der Livia. A
- m ersten Sonntag im Monat sind staatliche Museen meist gratis.\n13:00: M
- ittagessen\, danach Santa Maria Maggiore.\n15:30: Santa Prassede: eine K
- apelle ganz aus Goldmosaik. Dann San Pietro in Vincoli mit Michelangelos
-  Moses.\n17:00: Aperitivo und Bummeln in Monti.
+DESCRIPTION:9:30: 💎 Sant’Ivo alla Sapienza: nur sonntagvormittags of
+ fen. Lohnt das frühe Aufstehen.\n11:00: Palazzo Massimo: das gemalte Ga
+ rtenzimmer der Livia. Am ersten Sonntag im Monat sind staatliche Museen 
+ meist gratis.\n13:00: Mittagessen\, danach Santa Maria Maggiore.\n15:30:
+  Santa Prassede: eine Kapelle ganz aus Goldmosaik. Dann San Pietro in Vi
+ ncoli mit Michelangelos Moses.\n17:00: Aperitivo und Bummeln in Monti.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -170,7 +177,9 @@ DESCRIPTION:10:00: Villa Doria Pamphilj: Roms größter Park\, Pinien und
   Ruhe.\n11:15: Porta San Pancrazio und Fontanone\, der Brunnen mit Aussi
  cht.\n11:45: Gianicolo: um Punkt 12 Uhr knallt die Kanone.\n13:00: Hinun
  ter nach Trastevere: Mittagessen\, Santa Maria in Trastevere und die sti
- lle Santa Cecilia.\n16:00: Wer mag: die Unterkirche von San Crisogono.
+ lle Santa Cecilia.\n15:00: 💎 Chiostro dei Genovesi: ein versteckter G
+ arten bei Santa Cecilia. Vorher anrufen.\n16:00: Wer mag: die Unterkirch
+ e von San Crisogono.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -181,8 +190,9 @@ DTEND;VALUE=DATE:20280105
 SUMMARY:🏟️ Kolosseum & Forum Romanum
 DESCRIPTION:10:00: Kolosseum: Zeitfenster vorher online buchen.\n11:30: P
  alatin und Forum Romanum mit demselben Ticket. Im Winter ist um 15:30 Uh
- r letzter Einlass.\n15:00: Kaffee\, dann hinauf aufs Kapitol.\n16:30: Ka
- pitol-Terrasse: das Forum im Abendlicht\, gratis.
+ r letzter Einlass.\n14:30: Kaffeepause.\n15:30: 💎 Krippe in Santi Cos
+ ma e Damiano: ganz Neapel im Kleinformat\, direkt am Forum.\n16:30: Kapi
+ tol-Terrasse: das Forum im Abendlicht\, gratis.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -196,8 +206,10 @@ DESCRIPTION:9:30: San Clemente: drei Kirchenzeiten übereinander. Ausgrab
  rstecktem Kreuzgang\, mittwochvormittags meist bis ca. 11:45 Uhr offen.\
  n12:00: Santo Stefano Rotondo: eine Kirche ohne Ecken\, im Winter ca. 10
  –13 und 14–17 Uhr.\n13:00: Durch die Villa Celimontana und lange Mit
- tagspause.\n18:00: Piazza Navona: am Vorabend von Epiphanias ist hier am
-  meisten los.
+ tagspause.\n14:30: 💎 Case Romane del Celio: bemalte Zimmer unter eine
+ r Kirche.\n16:30: 💎 Casa Museo Mario Praz: Wohnung eines Sammlers\, 3
+  Minuten von der Piazza Navona. Reservieren.\n18:00: Piazza Navona: am V
+ orabend von Epiphanias ist hier am meisten los.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
