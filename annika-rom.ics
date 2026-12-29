@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Capodanno//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rom 2027/28
+BEGIN:VEVENT
+UID:rom-20271223@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:🎨 Leise ankommen: Jugendstil & Weihnachtsmarkt
+DESCRIPTION:14:30: Galleria Sciarra: ein bemalter Jugendstil-Innenhof\, 2
+  Minuten vom Trevi-Brunnen. Nur werktags offen\, ca. 9–18:30 Uhr\, des
+ halb gleich heute.\n15:15: Sant’Ignazio: die Kuppel\, die gar keine is
+ t.\n16:15: Stadio di Domiziano: die antiken Reste unter der Piazza Navon
+ a. Letzter Einlass meist ca. 18:20 Uhr.\n17:30: Weihnachtsmarkt Piazza N
+ avona: erst unten das Stadion\, jetzt oben die Lichter.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271224@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:🕯️ Heiligabend: Markt\, Caravaggio & Christmette
+DESCRIPTION:10:00: Largo Argentina: Tempel\, Caesar und Katzen.\n10:30: C
+ ampo de’ Fiori und gleich dahinter der Passetto del Biscione\, ein bem
+ alter Geheimgang.\n11:30: Caravaggio-Runde: San Luigi dei Francesi und S
+ ant’Agostino. Münzen fürs Licht mitnehmen.\nNachmittag: Pause. Läde
+ n und Restaurants schließen heute oft früh\, Busse und Metro fahren ab
+ ends eingeschränkt. Essen vorher einkaufen oder reservieren.\nAbend: Ch
+ ristmette: Petersdom (kostenloses Ticket\, lange vorher anfragen) oder s
+ timmungsvoll in Santa Maria in Aracoeli. Uhrzeiten im Dezember 2027 prü
+ fen.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271225@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:🎄 Weihnachten auf dem Petersplatz
+DESCRIPTION:Vormittag: Ausschlafen und lange frühstücken.\n11:00: Peter
+ splatz: Große Krippe und Baum anschauen. Zeit für die Sicherheitskontr
+ olle einplanen.\n12:00: Urbi et Orbi: der Weihnachtssegen vom Balkon\, o
+ hne Ticket.\n13:00: Über die Via della Conciliazione zur Engelsbrücke 
+ mit ihren zehn Engeln. Danach ist Feiertag\, auch für dich.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271226@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:🌿 Via Appia Antica: Rom ohne Rom
+DESCRIPTION:10:30: Domine Quo Vadis: kleine Kirche mit großer Legende. H
+ ier beginnt der Spaziergang.\n11:30: San Sebastiano\, dann der Circo di 
+ Massenzio\, eine Rennbahn\, auf der heute Gras wächst.\n12:30: Cecilia 
+ Metella: ein Grab wie eine Burg.\n13:30: Weiter auf dem alten Pflaster b
+ is Capo di Bove mit Garten und kleinen Thermen. So weit gehen\, wie du L
+ ust hast\, und auf demselben Weg zurück.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271227@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:🧚 Coppedè: das Märchenviertel
+DESCRIPTION:11:00: Quartiere Coppedè: Froschbrunnen\, Spinnenpalast und 
+ ein Kronleuchter unter freiem Himmel. Jederzeit zugänglich.\n12:30: Mit
+ tagessen im Viertel\, danach mit dem Bus Richtung Via XX Settembre.\n15:
+ 30: Santa Maria della Vittoria: Berninis „Verzückung der heiligen Ter
+ esa“. Nur 5 Minuten weiter: San Carlino\, Borrominis kleines Wunder.\n
+ 16:45: Wer mag: Kapuzinergruft an der Via Veneto.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271228@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:🏺 Ostia Antica & das neue Museo Ostiense
+DESCRIPTION:10:00: Ankommen am Bahnhof Ostia Antica\, 5–10 Minuten zu F
+ uß zum Eingang.\n10:30: Ostia Antica: Thermen des Neptun\, Theater\, Pi
+ azzale delle Corporazioni.\n12:00: ✨ Museo Ostiense: nach langer Sanie
+ rung im Juli 2024 neu eröffnet\, mit 12 Themensälen. Im Winter öffnet
+  es erst ca. 10:30 Uhr.\n13:30: Picknick\, danach zur Synagoge am Rand d
+ es Geländes. Im Winter schließt alles am Nachmittag.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271229@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:⚙️ Götter im Kraftwerk & Sonnenuntergang im Orangengarten
+DESCRIPTION:11:00: Centrale Montemartini: antike Statuen zwischen Dieselm
+ otoren. Di–So 9–19 Uhr.\n13:00: Vorbei an der Cestius-Pyramide zum M
+ ercato di Testaccio: Streetfood zum Mittag.\n15:30: Schlüsselloch der M
+ alteser\, danach der Orangengarten. Sonnenuntergang gegen 16:45 Uhr.\n17
+ :00: Hinunter zur Bocca della Verità. Die Vorhalle schließt im Winter 
+ früh\, durchs Gitter sieht man sie aber auch.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271230@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:⛪ Petersdom mit Kuppel
+DESCRIPTION:7:30: Kuppel des Petersdoms: morgens ist es am leersten. Zu F
+ uß 551 Stufen oder mit dem Aufzug und dann noch ca. 320.\n9:30: Petersd
+ om: Pietà\, Baldachin\, Grotten. Der Abstieg von der Kuppel führt meis
+ t direkt hinein.\n11:00: Campo Santo Teutonico: der stille deutsche Frie
+ dhof hinter der Schweizergarde\, nur vormittags.\n12:30: Pizza bianca be
+ i Il Gianfornaio in Prati.\n14:00: Engelsburg\, wenn du noch Kraft hast.
+  Sonst: Mittagsschlaf. Morgen wird es spät.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20271231@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:🎆 Silvester: Konzert im Circo Massimo
+DESCRIPTION:11:00: Galleria Spada: Borrominis Gang\, der die Augen austri
+ ckst. Silvester-Öffnung vorher prüfen.\n12:00: Schildkrötenbrunnen\, 
+ Ghetto und Tiberinsel\, dazu frittierte Artischocken.\n14:30: Heimgehen 
+ und ausruhen. Warme Schichten bereitlegen\, früh essen.\nca. 19:00: Zum
+  Circo Massimo. Der Platz hat begrenzte Kapazität\, wer früh kommt\, k
+ ommt sicher rein.\nca. 21:00: 🎶 Capodanno-Konzert\, gratis\, bis nach
+  Mitternacht. Buon anno\, Annika!
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20280101@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:🥁 Neujahrsparade: Rome Parade
+DESCRIPTION:Vormittag: Ausschlafen. Ernsthaft.\n11:30: Für Frühaufstehe
+ r: Neujahrssprung in den Tiber von der Ponte Cavour\, traditionell um 12
+  Uhr.\n13:30: Santa Maria del Popolo (zwei Caravaggios\, falls keine Mes
+ se ist) und hinauf zur Wasseruhr im Pincio-Park.\n14:30: Platz suchen\, 
+ siehe Wo stehen?\nca. 15:30: 🥁 Rome Parade: Marching Bands\, Cheerlea
+ der und Fahnenschwinger\, gratis.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20280102@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:✨ Gratis-Sonntag: Gartenzimmer & Goldmosaike
+DESCRIPTION:11:00: Palazzo Massimo: das gemalte Gartenzimmer der Livia. A
+ m ersten Sonntag im Monat sind staatliche Museen meist gratis.\n13:00: M
+ ittagessen\, danach Santa Maria Maggiore.\n15:30: Santa Prassede: eine K
+ apelle ganz aus Goldmosaik. Dann San Pietro in Vincoli mit Michelangelos
+  Moses.\n17:00: Aperitivo und Bummeln in Monti.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20280103@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:💥 Villa Pamphilj\, Kanone & Trastevere
+DESCRIPTION:10:00: Villa Doria Pamphilj: Roms größter Park\, Pinien und
+  Ruhe.\n11:15: Porta San Pancrazio und Fontanone\, der Brunnen mit Aussi
+ cht.\n11:45: Gianicolo: um Punkt 12 Uhr knallt die Kanone.\n13:00: Hinun
+ ter nach Trastevere: Mittagessen\, Santa Maria in Trastevere und die sti
+ lle Santa Cecilia.\n16:00: Wer mag: die Unterkirche von San Crisogono.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20280104@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:🏟️ Kolosseum & Forum Romanum
+DESCRIPTION:10:00: Kolosseum: Zeitfenster vorher online buchen.\n11:30: P
+ alatin und Forum Romanum mit demselben Ticket. Im Winter ist um 15:30 Uh
+ r letzter Einlass.\n15:00: Kaffee\, dann hinauf aufs Kapitol.\n16:30: Ka
+ pitol-Terrasse: das Forum im Abendlicht\, gratis.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20280105@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:🤫 Der geheime Celio & die Nacht der Befana
+DESCRIPTION:9:30: San Clemente: drei Kirchenzeiten übereinander. Ausgrab
+ ung online buchen.\n10:45: Santi Quattro Coronati: Klosterfestung mit ve
+ rstecktem Kreuzgang\, mittwochvormittags meist bis ca. 11:45 Uhr offen.\
+ n12:00: Santo Stefano Rotondo: eine Kirche ohne Ecken\, im Winter ca. 10
+ –13 und 14–17 Uhr.\n13:00: Durch die Villa Celimontana und lange Mit
+ tagspause.\n18:00: Piazza Navona: am Vorabend von Epiphanias ist hier am
+  meisten los.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rom-20280106@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:🧹 Befana\, Heilige Drei Könige & Arrivederci
+DESCRIPTION:10:00: Viva la Befana: historischer Festzug auf der Via della
+  Conciliazione\, in früheren Jahren ab 10 Uhr.\n12:00: Angelus auf dem 
+ Petersplatz.\n14:00: Letzte Runde über den Markt auf der Piazza Navona.
+ \n16:30: Trevi-Brunnen: Münze mit der rechten Hand über die linke Schu
+ lter. Wer das tut\, kommt zurück. Das ist der Plan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:konzert@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART:20271231T200000Z
+DTEND:20280101T000000Z
+SUMMARY:🎆 Konzert Circo Massimo (Uhrzeit prüfen)
+LOCATION:Circo Massimo\, Roma
+END:VEVENT
+BEGIN:VEVENT
+UID:parade@capodanno
+DTSTAMP:20261229T120000Z
+DTSTART:20280101T143000Z
+DTEND:20280101T170000Z
+SUMMARY:🥁 Rome Parade (Uhrzeit prüfen)
+LOCATION:Piazza del Popolo\, Roma
+END:VEVENT
+END:VCALENDAR
