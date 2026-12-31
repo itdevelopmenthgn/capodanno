@@ -61,7 +61,8 @@ DAYS=[
 ("31","Dez","Fr","🎆","Silvester: Konzert im Circo Massimo",["🎆 Konzert","🌀 Galleria Spada","🥨 Ghetto","😴 Pause"],[
  ("11:00","<a class='pl' href='orte/navona.html#spada'><strong>Galleria Spada</strong></a>: Borrominis Gang, der die Augen austrickst. Silvester-Öffnung vorher prüfen."),
  ("12:00","<a class='pl' href='orte/trastevere.html'><strong>Schildkrötenbrunnen, Ghetto und Tiberinsel</strong></a>, dazu frittierte Artischocken."),
- ("14:30","<strong>Heimgehen und ausruhen.</strong> Warme Schichten bereitlegen, früh essen."),
+ ("14:30","<strong>Heimgehen und ausruhen.</strong> Warme Schichten bereitlegen."),
+ ("ca. 17:30","🍽️ <strong>Silvesteressen:</strong> <a class='pl' href='silvester.html#cotechino'><strong>Cotechino precotto mit Linsen</strong></a>, das italienische Glücksessen. In gut 20 Minuten fertig, am besten schon am 30.12. einkaufen."),
  ("ca. 19:00","Zum <a class='pl' href='silvester.html#konzert'><strong>Circo Massimo</strong></a>. Der Platz hat begrenzte Kapazität, wer früh kommt, kommt sicher rein."),
  ("ca. 21:00","🎶 <strong>Capodanno-Konzert</strong>, gratis, bis nach Mitternacht. <strong>Buon anno, Annika!</strong>")],
  "Ⓜ️ B bis <span class='stop'>Circo Massimo</span>. Ist die Station gesperrt: <span class='stop'>Piramide</span> oder <span class='stop'>Colosseo</span> und den Rest laufen. Gestrichelt: Weg am Abend."),
