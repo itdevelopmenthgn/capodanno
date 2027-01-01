@@ -4,9 +4,9 @@ import json,os,re,html,datetime as dt
 from inhalt import DAYS,PLACES,JOKER,JUWELEN,lupa,P,U
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
 R=json.load(open("tools/routen.json"))
-V="4"
+V="5"
 COL=dict(zip([d[0] for d in DAYS],["#e4572e","#8e44ad","#c0392b","#3e8e5a","#d6457f","#b9770e","#16a085","#2f7da8","#1f2a44","#d4a017","#7d3c98","#27ae60","#d35400","#148f77","#5b4a9c"]))
-NAV=[("index.html","Start"),("zeitplan.html","Tagesplan"),("silvester.html","Silvester & Neujahr"),("orte.html","Orte"),("juwelen.html","💎 Juwelen"),("karte.html","Karte"),("unterwegs.html","Unterwegs")]
+NAV=[("index.html","Start"),("zeitplan.html","Tagesplan"),("silvester.html","Silvester & Neujahr"),("orte.html","Orte"),("juwelen.html","💎 Juwelen"),("kirchen.html","⛪ Kirchen"),("karte.html","Karte"),("unterwegs.html","Unterwegs")]
 def lab(d): return f"{d[2]} {int(d[0])}.{'12' if d[1]=='Dez' else '1'}."
 def page(f,title,body,desc,leaf=False,extra=""):
     pre="../" if "/" in f else ""
@@ -157,10 +157,38 @@ TODO=[("mette","<strong>Herbst 2027:</strong> Gratis-Ticket für die Christmette
 page("index.html","Buon anno, Annika! – Rom 2027/28",f'''<div class="hero"><p class="kicker">Ciao Annika!</p><h1>Dein Silvester in Rom</h1>
 <p class="lead">Dein letztes Jahr in Italien verdient ein großes Finale: Konzert im Circo Massimo, Neujahrsparade und dazwischen viele stille, schöne Ecken, die kaum jemand kennt. Vom 23. Dezember 2027 bis zum 6. Januar 2028, ganz ohne Stress.</p>
 <div class="card sun"><p class="countdown" id="countdown">23.12.2027</p><p id="countdown-sub" class="muted"></p></div></div>
-<section><div class="tiles"><a class="tile terra" href="silvester.html#konzert"><span class="ico">🎆</span><h3>Konzert im Circo Massimo</h3><p>Mitternacht mit ganz Rom, gratis und unter freiem Himmel.</p><span class="when">Fr 31.12. · ca. 21 Uhr</span></a><a class="tile sun" href="silvester.html#parade"><span class="ico">🥁</span><h3>Neujahrsparade</h3><p>Marching Bands und Cheerleader rund um die Piazza del Popolo.</p><span class="when">Sa 1.1. · ca. 15:30 Uhr</span></a><a class="tile pino" href="juwelen.html"><span class="ico">💎</span><h3>Verborgene Juwelen</h3><p>Eine Wasserstadt unter dem Trevi-Brunnen, ein Eulenhaus, Handabdrücke aus dem Jenseits.</p><span class="when">11 Geheimtipps</span></a></div></section>
+<section><div class="tiles"><a class="tile terra" href="silvester.html#konzert"><span class="ico">🎆</span><h3>Konzert im Circo Massimo</h3><p>Mitternacht mit ganz Rom, gratis und unter freiem Himmel.</p><span class="when">Fr 31.12. · ca. 21 Uhr</span></a><a class="tile sun" href="silvester.html#parade"><span class="ico">🥁</span><h3>Neujahrsparade</h3><p>Marching Bands und Cheerleader rund um die Piazza del Popolo.</p><span class="when">Sa 1.1. · ca. 15:30 Uhr</span></a><a class="tile pino" href="juwelen.html"><span class="ico">💎</span><h3>Verborgene Juwelen</h3><p>Eine Wasserstadt unter dem Trevi-Brunnen, ein Eulenhaus, Handabdrücke aus dem Jenseits.</p><span class="when">11 Geheimtipps</span></a><a class="tile tiber" href="kirchen.html"><span class="ico">⛪</span><h3>Alle Kirchen Roms</h3><p>Ein Fahrplan zum Abhaken, mal drei, mal zwölf Kirchen am Tag.</p><span class="when">Januar 2027 – Juni 2028</span></a></div></section>
 <section><h2>Die 15 Tage auf einen Blick</h2><ul class="week">{week}</ul></section>
 <section><h2>✨ Neu und besonders</h2><div class="grid"><div class="card tiber"><h3>🧗 Petersdom-Kuppel</h3><p>551 Stufen bis zum besten Blick über Rom. <a href="orte/petersdom.html#kuppel">So klappt es</a></p></div><div class="card terra"><h3>🏟️ Stadio di Domiziano</h3><p>Die Arena unter der Piazza Navona. <a href="orte/navona.html#stadio">Hinuntersteigen</a></p></div><div class="card sun"><h3>🏺 Museo Ostiense</h3><p>Das Museum in Ostia Antica ist neu gestaltet und wieder offen. <a href="orte/ostia.html#museo">Alles dazu</a></p></div></div></section>
 <section><h2>✅ Vorher erledigen</h2><div class="card pino" id="vorher"><ul class="todo">{"".join(f'<li><label><input type="checkbox" data-id="{i}"><span>{t}</span></label></li>' for i,t in TODO)}</ul><p class="hint"><span data-count-for="vorher" data-label="erledigt"></span></p></div></section>''',"Ein Rom-Reiseführer für den Jahreswechsel 2027/28")
+
+# ---------- Kirchen-Fahrplan (Daten: tools/kirchen.json, aus OpenStreetMap, Stand 1.1.2027)
+KI=json.load(open("tools/kirchen.json")); KT=[x for w in KI["w"] for x in w["t"]]; KN=len(KI["k"])
+open("kirchen-daten.js","w").write("window.KIRCHEN="+json.dumps(KI,ensure_ascii=False,separators=(",",":"))+";\n")
+kz=lambda y:sum(x["typ"]==y for x in KT)
+filt="".join(f'<button type="button" class="btn small" data-f="{f}" aria-pressed="{"true" if f=="alle" else "false"}">{n}</button> ' for f,n in [("alle","Alle"),("offen","Noch offen"),("mini","🟢 Piccolina"),("spazier","🟡 Passeggiata"),("giro","🟠 Gran Giro"),("maratona","🔴 Maratona"),("ausflug","🚗 Ausflug")])
+page("kirchen.html","Alle Kirchen Roms – der Fahrplan",f'''<div class="hero"><p class="kicker">Das Projekt für Verrückte</p><h1>Alle Kirchen Roms</h1>
+<p class="lead">{KN} Kirchen in {len(KT)} Touren, vom 13. Januar 2027 bis Anfang Juni 2028. Mal drei nach Feierabend, mal zwölf an einem Samstag. Jede Kirche kommt genau einmal vor.</p>
+<div class="card sun"><p class="countdown" id="k-zahl">0 von {KN} Kirchen</p><div class="kbar"><span id="k-balken"></span></div><p id="k-soll" class="muted"></p></div>
+<p><a class="btn small primary" href="#plan">🗓 Zum Fahrplan</a> <a class="btn small" href="#regeln">📏 Spielregeln</a> <a class="btn small" href="#finale">🏆 Finale</a> <a class="btn small" href="annika-kirchen.ics">📅 Touren in den Kalender</a></p></div>
+<section><h2>👉 Als Nächstes</h2><div id="k-next"></div></section>
+<section><h2>🌡️ Wie viel Kirche darf es sein?</h2><div class="grid">
+<div class="card pino"><h3>🟢 Piccolina</h3><p>2–4 Kirchen, ca. 1 Stunde. Mittwochs ab 17 Uhr, wenn die Kirchen wieder offen sind. <strong>{kz("mini")}-mal</strong></p></div>
+<div class="card sun"><h3>🟡 Passeggiata</h3><p>Bis 6 Kirchen, ein Spaziergang mit Kaffeepause. <strong>{kz("spazier")}-mal</strong></p></div>
+<div class="card tiber"><h3>🟠 Gran Giro</h3><p>7–9 Kirchen, ein Vormittag. <strong>{kz("giro")}-mal</strong></p></div>
+<div class="card terra"><h3>🔴 Maratona</h3><p>12 Kirchen an einem Vormittag in der Altstadt, nur in kühlen Monaten. <strong>{kz("maratona")}-mal</strong></p></div>
+<div class="card"><h3>🚗 Ausflug</h3><p>Die weiten Außenbezirke, am besten zu zweit mit Auto oder Roller. <strong>{kz("ausflug")}-mal</strong></p></div>
+<div class="card"><h3>🃏 Joker & Pausen</h3><p>5 Joker-Wochen zum Nachholen. Frei sind Ostern, fast der ganze August und Weihnachten.</p></div></div></section>
+<section id="regeln"><h2>📏 Spielregeln</h2>{U("<strong>Öffnungszeiten:</strong> Viele Kirchen sind nur ca. 8–12 und 16–19 Uhr offen, kleine oft nur zur Messe. Die Zeiten in den Listen stammen aus OpenStreetMap und können veraltet sein.","<strong>Zu?</strong> Von außen anschauen zählt als besucht. Wer es streng mag, kommt in der Joker-Woche wieder.","<strong>Messe?</strong> Leise hinten setzen oder draußen warten. Nicht herumlaufen und nicht fotografieren.","<strong>Dabei haben:</strong> Tuch für die Schultern, 50-Cent-Stücke fürs Licht, Wasserflasche.","<strong>Tauschen erlaubt:</strong> Bei Regen oder Hitze einfach eine andere Tour vorziehen.")}{lupa("Ich habe schon Tempel gezählt, bevor es Kirchen gab. Mein Tipp: nach jeder dritten ein Gelato.")}</section>
+<section id="plan"><h2>🗓 Der Fahrplan</h2><p class="map-tools">{filt}</p><p><label for="k-suche"><strong>🔎 Wann kommt welche Kirche?</strong></label><br><input id="k-suche" class="ksuche" type="search" placeholder="z. B. Clemente" autocomplete="off"></p><div id="k-treffer"></div><div id="k-liste"></div><noscript><p>Für den Fahrplan bitte JavaScript einschalten oder den <a href="annika-kirchen.ics">Kalender</a> laden.</p></noscript></section>
+<section><h2>📅 Besondere Tage</h2><div class="card"><table class="mtable"><tr><th>Tag</th><th>Warum</th></tr>
+<tr><td>21. Januar</td><td><strong>Sant’Agnese fuori le mura:</strong> Am Tag der heiligen Agnes werden traditionell zwei Lämmer gesegnet.</td></tr>
+<tr><td>10.2.–27.3.2027 und 1.3.–15.4.2028</td><td><strong>Stationskirchen:</strong> In der Fastenzeit ist jeden Tag eine andere alte Kirche dran. Gute Gelegenheit für Kirchen, die sonst oft zu sind.</td></tr>
+<tr><td>16.5.2027 und 4.6.2028</td><td><strong>Pantheon an Pfingsten:</strong> Nach der Messe regnet es traditionell Rosenblätter durch das Loch im Dach.</td></tr>
+<tr><td>29. Juni</td><td><strong>Peter und Paul:</strong> Roms Stadtfeiertag.</td></tr></table><p class="hint">Uhrzeiten bitte jeweils vorher prüfen.</p></div></section>
+<section id="finale"><h2>🏆 Das Finale: Giro delle Sette Chiese</h2>{P("Am <strong>Samstag, 3. Juni 2028</strong>, kommt die Krönung: die alte Wallfahrt zu den sieben großen Pilgerkirchen, die Filippo Neri im 16. Jahrhundert beliebt gemacht hat. Gut <strong>20 Kilometer</strong> zu Fuß, also früh losgehen oder auf zwei Tage verteilen. Du kennst dann alle sieben schon, es ist deine Abschiedsrunde.")}<ol><li>San Pietro</li><li>San Paolo fuori le mura</li><li>San Sebastiano</li><li>San Giovanni in Laterano</li><li>Santa Croce in Gerusalemme</li><li>San Lorenzo fuori le mura</li><li>Santa Maria Maggiore</li></ol>{P("Und am nächsten Tag ist <strong>Pfingsten</strong>: Mit etwas Glück stehst du im Pantheon unter dem Rosenregen. Einen schöneren Schluss gibt es nicht.")}</section>
+<section><h2>⭐ Bonus: Kapellen und Oratorien</h2><details class="kmonat"><summary><strong>{len(KI["b"])} Kapellen für Fortgeschrittene</strong></summary><p class="hint">Viele gehören zu Klöstern, Schulen oder zum Vatikan und sind nicht öffentlich. Sie zählen nicht zu den {KN}.</p><ul class="todo kliste" id="k-bonus"></ul></details></section>
+<section><h2>🔍 Wirklich alle?</h2>{P(f"Eine amtliche Liste gibt es nicht. Grundlage sind alle christlichen Kirchen mit Namen, die am 1.1.2027 in <a href='https://www.openstreetmap.org/' rel='noopener'>OpenStreetMap</a> im Stadtgebiet und im Vatikan eingetragen waren, auch orthodoxe, evangelische und andere. Zwei fehlende habe ich nachgetragen. {KI['ohne']} Orte ohne Namen fehlen. Einzelne Einträge können falsch, geschlossen oder doppelt sein.","Der Plan endet Anfang Juni 2028, weil in Italien dann meist die Sommerferien beginnen. Die genauen Ferientermine bitte prüfen.")}<p class="hint storage-hint">Häkchen werden nur in diesem Browser auf diesem Gerät gespeichert. Daten: © OpenStreetMap-Mitwirkende (ODbL).</p></section>''',"Fahrplan zu allen Kirchen Roms bis Sommer 2028",True,f'<script src="kirchen-daten.js?v={V}"></script><script src="kirchen.js?v={V}"></script>')
 
 # ---------- Kalender
 def esc(s): return re.sub("<[^>]+>","",html.unescape(s)).replace("\\","\\\\").replace(",","\\,").replace(";","\\;")
@@ -179,4 +207,11 @@ for i,d in enumerate(DAYS):
 for u,s,e,t,loc in [("konzert","20271231T200000Z","20280101T000000Z","🎆 Konzert Circo Massimo (Uhrzeit prüfen)","Circo Massimo, Roma"),("parade","20280101T143000Z","20280101T170000Z","🥁 Rome Parade (Uhrzeit prüfen)","Piazza del Popolo, Roma")]:
     L+=["BEGIN:VEVENT",f"UID:{u}@capodanno","DTSTAMP:20261229T120000Z",f"DTSTART:{s}",f"DTEND:{e}",f"SUMMARY:{t}","LOCATION:"+esc(loc),"END:VEVENT"]
 open("annika-rom.ics","w",newline="").write("\r\n".join(fold(x) for x in L+["END:VCALENDAR"])+"\r\n")
+KL=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Kirchen//DE","CALSCALE:GREGORIAN","X-WR-CALNAME:Alle Kirchen Roms"]
+TY=dict(mini="🟢 Piccolina",spazier="🟡 Passeggiata",giro="🟠 Gran Giro",maratona="🔴 Maratona",ausflug="🚗 Ausflug")
+for x in KT:
+    s=dt.datetime.fromisoformat(x["d"])+dt.timedelta(hours={"Mi":17,"Sa":9,"So":16}[x["tag"]])
+    KL+=["BEGIN:VEVENT",f"UID:kirche-{x['d']}@capodanno","DTSTAMP:20270101T120000Z",f"DTSTART;TZID=Europe/Rome:{s:%Y%m%dT%H%M%S}",f"DTEND;TZID=Europe/Rome:{s+dt.timedelta(minutes=x['min']):%Y%m%dT%H%M%S}","SUMMARY:"+esc(f"⛪ {x['n']} · {TY[x['typ']]}"),"DESCRIPTION:"+"\\n".join(esc(f"{i}. {KI['k'][j][0]}") for i,j in enumerate(x["k"],1)),"END:VEVENT"]
+KL+=["BEGIN:VEVENT","UID:kirche-finale@capodanno","DTSTAMP:20270101T120000Z","DTSTART;VALUE=DATE:20280603","DTEND;VALUE=DATE:20280604","SUMMARY:🏆 Giro delle Sette Chiese","END:VEVENT"]
+open("annika-kirchen.ics","w",newline="").write("\r\n".join(fold(x) for x in KL+["END:VCALENDAR"])+"\r\n")
 print("ok",len(pl),"Kartenpunkte")

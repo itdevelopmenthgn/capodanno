@@ -1,0 +1,1296 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kirchen//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Alle Kirchen Roms
+BEGIN:VEVENT
+UID:kirche-2027-01-13@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270113T170000
+DTEND;TZID=Europe/Rome:20270113T180000
+SUMMARY:⛪ Pigna · 🟢 Piccolina
+DESCRIPTION:1. Santissimo Nome di Maria al Foro Traiano\n2. Santa Maria d
+ i Loreto\n3. Basilica di San Marco
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-01-16@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270116T090000
+DTEND;TZID=Europe/Rome:20270116T110000
+SUMMARY:⛪ Colli Aniene · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di San Giovanni Crisostomo\n2. Chiesa di Santa Mari
+ a Maddalena de' Pazzi\n3. Opera dei Santi Angeli\n4. Chiesa di San Gelas
+ io I Papa\n5. Chiesetta di Rebibbia\n6. Chiesa del Sacro Cuore di Gesù 
+ a Ponte Mammolo\n7. Chiesa di San Domenico Savio\n8. Santa Bernadette So
+ ubirous
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-01-20@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270120T170000
+DTEND;TZID=Europe/Rome:20270120T174500
+SUMMARY:⛪ Monteverde (1) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Santa Maria Regina Pacis\n2. Basilica di San Pan
+ crazio
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-01-23@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270123T090000
+DTEND;TZID=Europe/Rome:20270123T113000
+SUMMARY:⛪ Monteverde (2) · 🟠 Gran Giro
+DESCRIPTION:1. Santa Maria madre della Provvidenza\n2. Nostra Signora del
+ la Salette\n3. San Giulio\n4. Parrocchia Santi Francesco e Caterina Patr
+ oni D'Italia\n5. Chiesa Salus Infirmorum\n6. Chiesa Centrale dei Cappell
+ ani dell’ospedale San Camillo\n7. San Damaso
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-01-24@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270124T160000
+DTEND;TZID=Europe/Rome:20270124T174500
+SUMMARY:⛪ Rund um Sant'Andrea al Quirinale · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa di Sant'Andrea al Quirinale\n2. Chiesa dei Santi Vi
+ tale e Compagni Martiri in Fovea\n3. San Paolo dentro le Mura\n4. Basili
+ ca di Santa Pudenziana al Viminale\n5. Chiesa del Bambin Gesù a via Urb
+ ana\n6. Chiesa evangelica battista ai Monti
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-01-27@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270127T170000
+DTEND;TZID=Europe/Rome:20270127T174500
+SUMMARY:⛪ Trevi (1) · 🟢 Piccolina
+DESCRIPTION:1. Santissimo Sacramento al Tritone\n2. Santi Claudio e Andre
+ a dei Borgognoni\n3. Chiesa di Santa Maria in Via
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-01-30@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270130T090000
+DTEND;TZID=Europe/Rome:20270130T113000
+SUMMARY:⛪ Rund um Sant'Agostino · 🔴 Maratona
+DESCRIPTION:1. Santi Bartolomeo e Alessandro a Piazza Colonna\n2. Chiesa 
+ di Santa Maria in Aquiro\n3. Santa Maria Maddalena in Campo Marzio\n4. S
+ an Salvatore alle Coppelle\n5. Chiesa di Santa Maria della Concezione in
+  Campo Marzio\n6. Chiesa di Sant'Antonio in Campo Marzio\n7. Sant’Ivo 
+ dei Bretoni\n8. Chiesa di Santa Lucia della Tinta\n9. Basilica di Sant'A
+ gostino\n10. Basilica di Sant’Apollinare alle Terme\n11. Chiesa di San
+  Luigi dei Francesi\n12. San Nicola dei Lorenesi
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-02-03@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270203T170000
+DTEND;TZID=Europe/Rome:20270203T174500
+SUMMARY:⛪ Monteverde (3) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa Parrocchiale della Trasfigurazione di Nostro Signor
+ e Gesù Cristo\n2. Nostra Signora di Coromoto
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-02-06@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270206T090000
+DTEND;TZID=Europe/Rome:20270206T110000
+SUMMARY:⛪ Trevi (2) · 🟠 Gran Giro
+DESCRIPTION:1. Santa Maria in Trivio\n2. Santi Vincenzo e Anastasio a Fon
+ tana di Trevi\n3. Santa Croce e San Bonaventura dei Lucchesi\n4. Santa R
+ ita da Cascia alle Vergini\n5. San Marcello al Corso\n6. Santa Maria in 
+ Via Lata\n7. Basilica dei Santi XII Apostoli\n8. Santa Maria del Carmine
+  alle Tre Cannelle
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-02-10@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270210T170000
+DTEND;TZID=Europe/Rome:20270210T174500
+SUMMARY:⛪ Rund um Santa Maria dell'Anima · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Santa Maria dell'Anima\n2. Chiesa di Santa Maria
+  della Pace\n3. Chiesa di Sant'Agnese in Agone
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-02-13@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270213T090000
+DTEND;TZID=Europe/Rome:20270213T104500
+SUMMARY:⛪ Quarticciolo · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Maria Immacolata alla Cervelletta\n2. Chie
+ sa di Nostra Signora di Czestochowa\n3. Chiesa di S. Vincenzo de’ Paol
+ i\n4. Chiesa Cristiana Evangelica\n5. Chiesa di San Cirillo Alessandrino
+ \n6. Sant'Anna a Tor Tre Teste\n7. Chiesa di Gesù Cristo dei Santi degl
+ i ultimi giorni
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-02-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270217T170000
+DTEND;TZID=Europe/Rome:20270217T180000
+SUMMARY:⛪ Garbatella · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Santa Galla\n2. Chiesa Cristiana Evangelica Batt
+ ista della Garbatella\n3. Chiesa di San Francesco Saverio alla Garbatell
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-02-20@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270220T090000
+DTEND;TZID=Europe/Rome:20270220T113000
+SUMMARY:⛪ Rund um Santi Martiri Cosma e Damiano · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa Santi Martiri Cosma e Damiano\n2. Chiesa di Santa M
+ arcella\n3. Chiesa di San Benedetto\n4. Chiesa dei Santi Aquila e Prisci
+ lla\n5. Chiesa di Gesù Divino Lavoratore\n6. Santa Passera
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-03@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270303T170000
+DTEND;TZID=Europe/Rome:20270303T174500
+SUMMARY:⛪ Ponte · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di San Biagio della Pagnotta\n2. Chiesa di Santa Ma
+ ria del Suffragio\n3. Chiesa di Santa Lucia del Gonfalone
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-06@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270306T090000
+DTEND;TZID=Europe/Rome:20270306T110000
+SUMMARY:⛪ Rund um Dio Padre Misericordioso · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Nostra Signora del Suffragio e Sant’Agostino d
+ i Canterbury\n2. Chiesa di Dio Padre Misericordioso\n3. Chiesa di San To
+ mmaso d'Aquino ad Alessandrino\n4. Chiesa dell'Ascensione di Nostro Sign
+ ore Gesù Cristo\n5. Chiesa di Gesù Adolescente a Via Prenestina\n6. Ch
+ iesa di San Bernardo da Chiaravalle\n7. Chiesa di San Francesco di Sales
+ \n8. Chiesa di San Felice da Cantalice
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-07@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270307T160000
+DTEND;TZID=Europe/Rome:20270307T183000
+SUMMARY:⛪ Monte Sacro (1) · 🟡 Passeggiata
+DESCRIPTION:1. Parrocchia Santissimo Redentore\n2. Parrocchia Santa Gemma
+  Galgani\n3. Parrocchia dei Santi Angeli Custodi\n4. Parrocchia di San F
+ edele da Sigmaringa\n5. Parrocchia San Fedele Martire\n6. Chiesa di Sant
+ 'Angela Merici
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-10@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270310T170000
+DTEND;TZID=Europe/Rome:20270310T181500
+SUMMARY:⛪ EUR · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Santa Maria in Scala Coeli\n2. Chiesa delle Picc
+ ole Sorelle di Gesù\n3. Chiesa di Santa Maria del Terzo Millennio alle 
+ Tre Fontane
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-13@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270313T090000
+DTEND;TZID=Europe/Rome:20270313T103000
+SUMMARY:⛪ Rund um Nuova · 🟡 Passeggiata
+DESCRIPTION:1. Baailica di San Giovanni dei Fiorentini\n2. Chiesa dei San
+ ti Celso e Giuliano\n3. Chiesa di San Salvatore in Lauro\n4. Chiesa Nuov
+ a\n5. Chiesa di San Tommaso in Parione\n6. Chiesa della Natività di Ges
+ ù
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270317T170000
+DTEND;TZID=Europe/Rome:20270317T174500
+SUMMARY:⛪ Regola (1) · 🟢 Piccolina
+DESCRIPTION:1. San Girolamo della Carità\n2. Santa Brigida\n3. San Loren
+ zo in Damaso
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-20@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270320T090000
+DTEND;TZID=Europe/Rome:20270320T113000
+SUMMARY:⛪ Rund um Sant'Ignazio di Loyola a Campo Marzio · 🔴 Maraton
+ a
+DESCRIPTION:1. Chiesa di San Macuto\n2. Sant'Ignazio di Loyola a Campo Ma
+ rzio\n3. Chiesa di Santo Stefano del Cacco\n4. Chiesa del Gesù\n5. Chie
+ sa di Santo Stanislao dei Polacchi\n6. Chiesa di Santa Caterina dei Funa
+ ri\n7. Sant’Ambrogio della Massima\n8. Chiesa di San Tommaso ai Cenci\
+ n9. Santa Maria del Pianto ai Catinari\n10. Chiesa di Santa Maria in Pub
+ licolis\n11. Santi Biagio e Carlo ai Catinari\n12. Gesù Nazareno all’
+ Argentina
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-03-31@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270331T170000
+DTEND;TZID=Europe/Rome:20270331T174500
+SUMMARY:⛪ Parrocchietta (1) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Nostra Signora di Valme\n2. Chiesa del Santo Vol
+ to di Gesù
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-03@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270403T090000
+DTEND;TZID=Europe/Rome:20270403T110000
+SUMMARY:⛪ Torre Spaccata · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di San Bonaventura da Bagnoregio\n2. Chiesa di San 
+ Giustino\n3. Chiesa di Santa Maria Regina Mundi\n4. Parrocchia Ortodossa
+  Sant'Alessio\n5. Chiesa San Giovanni Leonardi\n6. Chiesa di San Giusepp
+ e Moscati\n7. Chiesa dei Santi Gioacchino ed Anna\n8. Chiesa di San Stan
+ islao
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-07@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270407T170000
+DTEND;TZID=Europe/Rome:20270407T174500
+SUMMARY:⛪ Rund um Santa Maria sopra Minerva · 🟢 Piccolina
+DESCRIPTION:1. Basilica di Santa Maria sopra Minerva\n2. Chiesa di San Gi
+ ovanni della Pigna\n3. Santissime Stimmate di San Francesco
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-10@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270410T090000
+DTEND;TZID=Europe/Rome:20270410T113000
+SUMMARY:⛪ Poggio Ameno · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa dei Santi Vincenzo e Anastasio\n2. Chiesa di San Pa
+ olo alle Tre Fontane\n3. Chiesa di San Josemaría Escrivá de Balaguer\n
+ 4. Santi Martiri dell'Uganda a Poggio Ameno\n5. Chiesa di Nostra Signora
+  di Lourdes a Tor Marancia\n6. Chiesa di San Filippo Neri in Eurosia
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-11@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270411T160000
+DTEND;TZID=Europe/Rome:20270411T183000
+SUMMARY:⛪ Rund um Santa Maria degli Angeli e dei Martiri · 🟠 Gran G
+ iro
+DESCRIPTION:1. Chiesa evangelica metodista\n2. San Bernardo alle Terme\n3
+ . Basilica di Santa Maria degli Angeli e dei Martiri\n4. Basilica del Sa
+ cro Cuore di Gesù a Castro Pretorio\n5. Chiesa di San Nicola\n6. Chiesa
+  del Corpus Domini\n7. Santa Maria del Rosario e San Pietro Chanel\n8. C
+ hiesa del Sacro Cuore di Gesù
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-14@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270414T170000
+DTEND;TZID=Europe/Rome:20270414T174500
+SUMMARY:⛪ Rund um Sant'Andrea della Valle · 🟢 Piccolina
+DESCRIPTION:1. San Giuliano dei Fiamminghi\n2. Santissimo Sudario all’A
+ rgentina\n3. Basilica di Sant'Andrea della Valle
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270417T090000
+DTEND;TZID=Europe/Rome:20270417T104500
+SUMMARY:⛪ Regola (2) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di San Filippo Neri\n2. ex Chiesa di San Giovanni i
+ n Ayno\n3. Chiesa dello Spirito Santo dei Napoletani\n4. Chiesa di Sant'
+ Eligio degli Orefici\n5. Chiesa di Santa Maria in Monserrato degli Spagn
+ oli\n6. Chiesa di Santa Caterina da Siena\n7. Chiesa di Santa Caterina d
+ ella Rota\n8. Chiesa di San Tommaso di Canterbury
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-21@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270421T170000
+DTEND;TZID=Europe/Rome:20270421T174500
+SUMMARY:⛪ Casetta Mattei · 🟢 Piccolina
+DESCRIPTION:1. Chiesa Parrocchiale del Santissimo Crocifisso\n2. Nativit
+ à di Maria
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-24@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270424T090000
+DTEND;TZID=Europe/Rome:20270424T120000
+SUMMARY:⛪ Don Bosco · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Santa Maria Domenica Mazzarello\n2. Chiesa Crist
+ iano Evangelica\n3. Basilica di San Giovanni Bosco\n4. Parrocchia di San
+  Gabriele dell'Addolorata\n5. Chiesa dell’Assunzione di Maria a Tuscol
+ ano\n6. Chiesa di San Policarpo all'Acquedotto Claudio\n7. Chiesa di San
+  Tarcisio
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-04-28@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270428T170000
+DTEND;TZID=Europe/Rome:20270428T180000
+SUMMARY:⛪ Gianicolo · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria Assunta al Gianicolo\n2. San Giuseppe alla Lun
+ gara\n3. San Giacomo alla Lungara
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-01@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270501T090000
+DTEND;TZID=Europe/Rome:20270501T114500
+SUMMARY:⛪ Rund um San Paolo fuori le mura · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa di San Gregorio Magno\n2. Chiesa di San Leonardo Mu
+ rialdo\n3. Basilica di San Paolo fuori le mura\n4. Basilica di Santa Mar
+ ia Regina degli Apostoli alla Montagnola\n5. Chiesa di Gesù Buon Pastor
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-15@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270515T090000
+DTEND;TZID=Europe/Rome:20270515T110000
+SUMMARY:⛪ Osteria del Curato · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Sant'Ignazio d'Antiochia\n2. Chiesa di Santa Bar
+ bara\n3. Chiesa di San Raimondo Nonnato\n4. Chiesa di San Giovanni Batti
+ sta all’Osteria del Curato\n5. Chiesa cristiana evangelica\n6. Chiesa 
+ di Santi Mario e Compagni Martiri\n7. Chiesa di San Ferdinando Re\n8. Ch
+ iesa di Sant’Andrea Corsini
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-16@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270516T160000
+DTEND;TZID=Europe/Rome:20270516T183000
+SUMMARY:⛪ Quartiere Africano · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa del Gesù Bambino\n2. Chiesa di Santa Maria Goretti
+ \n3. Chiesa di Santa Emerenziana\n4. Parrocchia Sacri Cuori di Maria e G
+ esù\n5. Basilica di San Silvestro\n6. Chiesetta del Divino Amore\n7. Ch
+ iesa di San Saturnino
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-19@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270519T170000
+DTEND;TZID=Europe/Rome:20270519T191500
+SUMMARY:⛪ Val Cannuta (1) · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria della Presentazione\n2. San Giuseppe all'Aurel
+ io\n3. Basilica di Nostra Signora di Guadalupe e San Filippo Martire\n4.
+  Parrocchia S. Maria della Perseveranza
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-22@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270522T090000
+DTEND;TZID=Europe/Rome:20270522T104500
+SUMMARY:⛪ Rund um Pantheon · 🟠 Gran Giro
+DESCRIPTION:1. Santi Benedetto e Scolastica all’Argentina\n2. Santa Mar
+ ia in Monterone\n3. Chiesa di Santa Chiara\n4. Pantheon\n5. Sant’Eusta
+ chio in Campo Marzio\n6. Sant'Ivo alla Sapienza\n7. Chiesa di Nostra Sig
+ nora del Sacro Cuore\n8. San Pantaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-26@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270526T170000
+DTEND;TZID=Europe/Rome:20270526T180000
+SUMMARY:⛪ Borgo (1) · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria del Rosario in Prati\n2. Chiesa della Beata Ve
+ rgine Maria del Carmine\n3. Chiesa di Santa Maria in Transpontina
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-05-29@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270529T090000
+DTEND;TZID=Europe/Rome:20270529T110000
+SUMMARY:⛪ Ponte Linari · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Sant’Anna in Via di Torre Morena\n2. Chiesa di
+  Cristo Re\n3. Congregazione Religiosa dei Sacri Cuori di Gesù e Maria 
+ Scuola\n4. Chiesa di Sant'Andrea Apostolo\n5. Chiesa di San Matteo\n6. C
+ hiesa di San Girolamo Emiliani\n7. Chiesa Madre degli Orfani\n8. Chiesa 
+ di Santa Maria Regina della Pace
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-05@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270605T090000
+DTEND;TZID=Europe/Rome:20270605T111500
+SUMMARY:⛪ Parrocchietta (2) · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa di Santa Silvia\n2. Santa Maria del Carmine e San G
+ iuseppe al Casaletto\n3. Parrocchia San Raffaele Arcangelo al Trullo\n4.
+  Chiesa di Nostro Signore Gesù Cristo Divino Maestro\n5. Chiesa di San 
+ Girolamo a Corviale
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-06@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270606T160000
+DTEND;TZID=Europe/Rome:20270606T180000
+SUMMARY:⛪ Rund um Santa Maria della Vittoria · 🟠 Gran Giro
+DESCRIPTION:1. San Nicola da Tolentino\n2. Santa Susanna alle Terme di Di
+ ocleziano\n3. Santa Maria della Vittoria\n4. San Camillo de Lellis\n5. C
+ hiesa di San Patrizio a Villa Ludovisi\n6. Chiesa evangelica luterana\n7
+ . Sant'Andrea di Grecia\n8. Chiesa di Santa Maria Regina dei Cuori
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-09@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270609T170000
+DTEND;TZID=Europe/Rome:20270609T174500
+SUMMARY:⛪ Primavalle (1) · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria Assunta e San Giuseppe a Primavalle\n2. Chiesa
+  di Santa Maria della Salute a Primavalle
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-12@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270612T090000
+DTEND;TZID=Europe/Rome:20270612T104500
+SUMMARY:⛪ Tor Vergata · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Margherita Maria Alacoque\n2. Chiesa crist
+ iana evangelica\n3. Chiesa della Resurrezione di Nostro Signore Gesù Cr
+ isto\n4. Chiesa Neo-Apostolica di Roma\n5. Chiesa di San Gaudenzio a Tor
+ re Nova\n6. Chiesa di San Clemente a Torrenova\n7. Chiesa di Santa Maria
+  Madre del Redentore
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-16@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270616T170000
+DTEND;TZID=Europe/Rome:20270616T180000
+SUMMARY:⛪ Rund um San Pietro in Montorio · 🟢 Piccolina
+DESCRIPTION:1. Sant’Antonio Maria Zaccaria\n2. Chiesa di San Pietro in 
+ Montorio\n3. Santa Maria della Scala
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-19@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270619T090000
+DTEND;TZID=Europe/Rome:20270619T104500
+SUMMARY:⛪ Regola (3) · 🟡 Passeggiata
+DESCRIPTION:1. Santa Croce alla Lungara\n2. Chiesa di Santa Maria dell'Or
+ azione e Morte\n3. Santi Giovanni Evangelista e Petronio dei Bolognesi\n
+ 4. Chiesa di Santa Maria della Quercia\n5. Santa Barbara dei Librai\n6. 
+ Chiesa di Santa Maria in Grottapinta
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-23@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270623T170000
+DTEND;TZID=Europe/Rome:20270623T180000
+SUMMARY:⛪ Balduina (1) · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria Stella Matutina\n2. Santa Maria del Cenacolo\n
+ 3. San Fulgenzio
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-06-26@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270626T090000
+DTEND;TZID=Europe/Rome:20270626T123000
+SUMMARY:⛪ Monte Mario - Trionfale · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Gesù Divino Maestro\n2. Chiesa di San Cipriano\
+ n3. Chiesa Centrale del Sacro Cuore\n4. San Luigi di Monfort\n5. Santa R
+ ita da Cascia a Monte Mario\n6. San Francesco d'Assisi a Monte Mario (Ch
+ iesa nuova)\n7. Parrocchia San Gabriele Arcangelo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-03@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270703T090000
+DTEND;TZID=Europe/Rome:20270703T110000
+SUMMARY:⛪ Tor Bella Monaca · 🚗 Ausflug
+DESCRIPTION:1. Chiesa dei Santi Simone e Giuda Taddeo a Torre Angela\n2. 
+ Chiesa di San Patrizio a Colle Prenestino\n3. Chiesa di Sant'Edith Stein
+ \n4. Chiesa di Santa Rita a Torre Angela\n5. Chiesa di Santa Maria Causa
+  Nostrae Laetitiae\n6. Parrocchia Santa Maria Madre di Ospitalità\n7. C
+ hiesa di San Bernardino da Siena\n8. Chiesa di San Giovanni Maria Vianne
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-04@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270704T160000
+DTEND;TZID=Europe/Rome:20270704T184500
+SUMMARY:⛪ Trieste (1) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di San Luigi Gonzaga\n2. Chiesa di San Roberto Bell
+ armino\n3. Chiesa di Santa Teresa del Bambin Gesù in Panfilo\n4. Santa 
+ Maria Addolorata a piazza Buenos Aires\n5. Chiesa di Santa Maria della M
+ ercede e Sant’Adriano Martire\n6. Parrocchia San Giuseppe a Via Noment
+ ana\n7. Chiesa dei Santi Sette Fondatori\n8. Chiesa di Nostra Signora de
+ l Santissimo Sacramento e dei Santi Martiri Canadesi
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-07@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270707T170000
+DTEND;TZID=Europe/Rome:20270707T174500
+SUMMARY:⛪ Rund um San Crisogono · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria della Luce\n2. San Crisogono\n3. Sant’Agata 
+ in Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-10@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270710T090000
+DTEND;TZID=Europe/Rome:20270710T113000
+SUMMARY:⛪ Valle Castiglione · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Chiara alla Borghesiana\n2. Chiesa di Sant
+ a Maria della Fiducia\n3. Chiesa cristiana evangelica\n4. Chiesa di Sant
+ a Maria Madre della Chiesa\n5. Chiesa di San Vittorino Martire\n6. Santu
+ ario Nostra Signora di Fatima\n7. Chiesa di Santa Maria a San Vittorino\
+ n8. Chiesa di San Michele Archangelo a Giardini di Corcolle
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-14@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270714T170000
+DTEND;TZID=Europe/Rome:20270714T174500
+SUMMARY:⛪ Primavalle (2) · 🟢 Piccolina
+DESCRIPTION:1. San Filippo Neri alla Pineta Sacchetti\n2. Chiesa di San L
+ ino
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270717T090000
+DTEND;TZID=Europe/Rome:20270717T111500
+SUMMARY:⛪ Borgo (2) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Santa Maria della Visitazione e San Francesco di
+  Sales\n2. Santa Maria del Ritiro al Gianicolo\n3. Chiesa di Sant'Onofri
+ o al Gianicolo\n4. North American College Chapel\n5. Curia Generalizia d
+ ell’Ordine di Sant’Agostino\n6. Chiesa dei Santi Michele e Magno\n7.
+  San Lorenzo in Piscibus\n8. Chiesa di Santo Spirito in Sassia
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-24@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270724T090000
+DTEND;TZID=Europe/Rome:20270724T113000
+SUMMARY:⛪ Balduina (2) · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa di Santa Maria Immacolata di Lourdes\n2. Chiesa di 
+ Sant'Ambrogio\n3. Chiesa di San Giuseppe Cottolengo\n4. Chiesa di Santa 
+ Paola Romana\n5. Chiesa di San Pio X\n6. Santa Maria del Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-25@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270725T160000
+DTEND;TZID=Europe/Rome:20270725T190000
+SUMMARY:⛪ Fonte Meravigliosa (1) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Santa Barbara\n2. Chiesa del Comprensorio Città
+  Militare Cecchignola\n3. Chiesa di San Mauro Abate\n4. Chiesa di San Gi
+ useppe da Copertino\n5. Chiesa di Sante Perpetua e Felicita\n6. San Marc
+ o Evangelista in Agro Laurentino\n7. Chiesa dello Spirito Santo alla Fer
+ ratella
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-28@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270728T170000
+DTEND;TZID=Europe/Rome:20270728T174500
+SUMMARY:⛪ Ghetto · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di San Nicola in Carcere\n2. Chiesa di San Gregorio
+  della Divina Pietà\n3. Chiesa di San Giovanni Calibita
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-07-31@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270731T090000
+DTEND;TZID=Europe/Rome:20270731T104500
+SUMMARY:⛪ Villaggio Prenestino · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Elisabetta d'Ungheria\n2. Chiesa di Santa 
+ Maria di Loreto a Castelverde\n3. Chiesa di Sant’Eligio ad Ovile\n4. C
+ hiesa di Santa Maria Josefa del Cuore di Gesù\n5. Chiesa di San Massimi
+ liano Kolbe a Via Prenestina\n6. Chiesa di San Luigi di Montfort in Via 
+ Prenestina\n7. Chiesa di Santa Teresa di Calcutta
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-01@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270901T170000
+DTEND;TZID=Europe/Rome:20270901T181500
+SUMMARY:⛪ Aventin (1) · 🟢 Piccolina
+DESCRIPTION:1. Basilica dei Santi Bonifacio ed Alessio all’Aventino\n2.
+  Chiesa di Santa Maria del Priorato\n3. Chiesa di San Francesco a Ripa
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-04@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270904T090000
+DTEND;TZID=Europe/Rome:20270904T110000
+SUMMARY:⛪ Val Cannuta (2) · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa e Santuario di San Giovanni Battista de La Salle\n2
+ . Chiesa di San Leone\n3. Chiesa di San Pio V\n4. Chiesa di Santa Maria 
+ del Riposo\n5. Santi Protomartiri Romani\n6. Chiesa di Santa Maria Media
+ trice
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-08@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270908T170000
+DTEND;TZID=Europe/Rome:20270908T174500
+SUMMARY:⛪ Rund um San Pietro · 🟢 Piccolina
+DESCRIPTION:1. Basilica di San Pietro\n2. Chiesa di San Gregorio VII
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-11@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270911T090000
+DTEND;TZID=Europe/Rome:20270911T120000
+SUMMARY:⛪ Rund um Santa Maria della Pietà · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Sant'Egidio a Borgo\n2. Chiesa di Sant'Anna dei 
+ Palafrenieri\n3. Chiesa di Santa Maria della Pietà\n4. Santa Maria dell
+ e Grazie alle Fornaci\n5. Chiesa di Santa Caterina Martire\n6. Chiesa de
+ l Colleggio Pio Romeno\, l'Annunciazione del Signore\n7. Chiesa del Sacr
+ o Cuore di Gesù a Villa Lante\n8. Santa Maria dei Sette Dolori
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-18@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270918T090000
+DTEND;TZID=Europe/Rome:20270918T111500
+SUMMARY:⛪ Settecamini · 🚗 Ausflug
+DESCRIPTION:1. Chiesa della Santissima Trinità a Lunghezza\n2. Chiesa di
+  San Pietro Apostolo\n3. Chiesa di Santa Restituta\n4. Chiesa di Sant'Al
+ essio\n5. Chiesa di Santa Maria dell'Olivo a Settecamini\n6. Chiesa di S
+ ant'Enrico\n7. Sant'Alessandro\n8. Chiesa di San Benedetto Giuseppe Labr
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-19@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270919T160000
+DTEND;TZID=Europe/Rome:20270919T174500
+SUMMARY:⛪ Rund um Trinità dei Monti · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa di San Marone\n2. Sant’Isidoro a Capo le Case\n3.
+  Chiesa di Trinità dei Monti\n4. Chiesa dei Santi Giorgio e Martiri ing
+ lesi\n5. Sant'Atanasio\n6. Chiesa di Ognissanti
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-22@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270922T170000
+DTEND;TZID=Europe/Rome:20270922T180000
+SUMMARY:⛪ San Saba · 🟢 Piccolina
+DESCRIPTION:1. Basilica di Santa Balbina\n2. Basilica di San Saba\n3. Chi
+ esa di Santa Prisca
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-25@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270925T090000
+DTEND;TZID=Europe/Rome:20270925T121500
+SUMMARY:⛪ Monte Sacro (2) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di San Basilio\n2. Chiesa di Sant'Agostina Pietrant
+ oni\n3. Chiesa di San Cleto\n4. Chiesa di San Liborio\n5. Chiesa Sant'Ac
+ hille\n6. Parrocchia San Mattia Apostolo\n7. Chiesa di San Ponziano\n8. 
+ Santa Maria Assunta
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-09-29@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20270929T170000
+DTEND;TZID=Europe/Rome:20270929T180000
+SUMMARY:⛪ San Giovanni (1) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di San Giovanni a Porta Latina\n2. Chiesa di Santa 
+ Caterina da Siena\n3. Vecchia chiesa di Santa Caterina
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-02@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271002T090000
+DTEND;TZID=Europe/Rome:20271002T114500
+SUMMARY:⛪ Della Vittoria · 🟠 Gran Giro
+DESCRIPTION:1. Santa Maria delle Grazie al Trionfale\n2. Basilica di San 
+ Giuseppe al Trionfale\n3. Santa Giovanna Antida Thouret\n4. San Lazzaro 
+ in Borgo\n5. Chiesa di Santa Lucia\n6. Basilica del Sacro Cuore di Crist
+ o Re\n7. Chiesa di Sant'Andrea del Vignola\n8. Basilica di Sant'Eugenio
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-16@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271016T090000
+DTEND;TZID=Europe/Rome:20271016T103000
+SUMMARY:⛪ Rund um San Bartolomeo all'Isola · 🟡 Passeggiata
+DESCRIPTION:1. Basilica di San Bartolomeo all'Isola\n2. Chiesa di San Ben
+ edetto in Piscinula\n3. Sant'Andrea dei Vascellari\n4. Santa Maria in Ca
+ ppella\n5. Basilica di Santa Cecilia in Trastevere\n6. San Giovanni Batt
+ ista dei Genovesi
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271017T160000
+DTEND;TZID=Europe/Rome:20271017T184500
+SUMMARY:⛪ Ponte Milvio · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Santa Chiara a Vigna Clara\n2. Chiesa di San Gae
+ tano\n3. Chiesa del Preziosissimo Sangue di Nostro Signore Gesù Cristo\
+ n4. Chiesa di Santa Maria Addolorata a Tor di Quinto\n5. Chiesa della Gr
+ an Madre di Dio\n6. Chiesa di San Valentino\n7. Basilica di Santa Croce 
+ a Via Flaminia
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-20@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271020T170000
+DTEND;TZID=Europe/Rome:20271020T180000
+SUMMARY:⛪ Celio · 🟢 Piccolina
+DESCRIPTION:1. Santi Marcellino e Pietro al Laterano\n2. Chiesa dei Santi
+  Andrea e Bartolomeo\n3. Battistero Lateranense
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-23@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271023T090000
+DTEND;TZID=Europe/Rome:20271023T111500
+SUMMARY:⛪ Belpoggio · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Sant'Alberto Magno\n2. Chiesa Santa Maria Delle 
+ Grazie\n3. Chiesa San Domenico Guzman\n4. Sant'Antonio di Padova a via S
+ alaria\n5. Chiesa di San Michele Arcangelo al Flaminio\n6. Chiesa dei Sa
+ nti Elisabetta e Zaccaria\n7. Chiesa di Sant'Alfonso De' Liguori
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-27@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271027T170000
+DTEND;TZID=Europe/Rome:20271027T180000
+SUMMARY:⛪ Tor Fiscale (1) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Sant'Urbano alla Caffarella\n2. Rovine Chiesa di
+  San Nicola a Capo di Bove
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-10-30@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271030T090000
+DTEND;TZID=Europe/Rome:20271030T113000
+SUMMARY:⛪ Rund um Santa Croce in Gerusalemme · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa della Natività di Nostro Signore Gesù Cristo\n2. 
+ Chiesa di San Martino I Papa\n3. Chiesa di Santa Maria Immacolata e San 
+ Giuseppe Benedetto Labre\n4. Santa Maria del Buon Aiuto\n5. Basilica di 
+ Santa Croce in Gerusalemme\n6. Chiesa di Santa Maria Immacolata e San Gi
+ ovanni Berchmans\n7. Chiesa San Tommaso Moro\n8. Chiesa della Divina Sap
+ ienza
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-06@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271106T090000
+DTEND;TZID=Europe/Rome:20271106T110000
+SUMMARY:⛪ Colle Salario · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santi Urbano e Lorenzo a Prima Porta\n2. Chiesa 
+ di San Crispino da Viterbo\n3. Chiesa di San Melchiade Papa al Labaro\n4
+ . Chiesa dei Santi Crisante e Daria\n5. Chiesa di San Giovanni della Cro
+ ce a Colle Salario\n6. Chiesa Santa Felicita e Figli Martiri\n7. Chiesa 
+ di Sant'Ugo\n8. Chiesa di Santa Maria della Speranza
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-07@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271107T160000
+DTEND;TZID=Europe/Rome:20271107T180000
+SUMMARY:⛪ Lido di Ostia · 🚗 Ausflug
+DESCRIPTION:1. Basilica di Sant'Aurea\n2. Church of Sant'Ercolano\n3. Chi
+ esa di Nostra Signora di Bonaria\n4. Chiesa di San Vincenzo de’ Paoli 
+ a Lido di Ostia\n5. Chiesa di Santa Monica al Lido di Ostia\n6. Chiesa C
+ ristiana Avventista del Settimo Giorno di Ostia\n7. Chiesa di Santa Tere
+ sa di Gesù Bambino\n8. Chiesa Cristiana Evangelica Pentecostale ADI - O
+ stia
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-10@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271110T170000
+DTEND;TZID=Europe/Rome:20271110T174500
+SUMMARY:⛪ Esquilin · 🟢 Piccolina
+DESCRIPTION:1. Sant'Eusebio all'Esquilino\n2. Santi Vito e Modesto\n3. Sa
+ nt'Alfonso dei Liguori
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-13@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271113T090000
+DTEND;TZID=Europe/Rome:20271113T113000
+SUMMARY:⛪ Rund um Santa Maria in Trastevere · 🔴 Maratona
+DESCRIPTION:1. Santa Dorotea\n2. San Giovanni della Malva in Trastevere\n
+ 3. Chiesa di San Salvatore in Onda\n4. Santissima Trinità dei Pellegrin
+ i ai Catinari\n5. Chiesa di San Salvatore in Campo\n6. Chiesa di Santa M
+ aria in Monticelli\n7. Chiesa di San Paolo alla Regola\n8. Sant’Egidio
+  a Trastevere\n9. Basilica di Santa Maria in Trastevere\n10. Chiesa di S
+ an Callisto\n11. Santa Margherita in Trastevere\n12. Sante Rufina e Seco
+ nda
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271117T170000
+DTEND;TZID=Europe/Rome:20271117T180000
+SUMMARY:⛪ San Giovanni (2) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Ognissanti in Via Appia Nuova\n2. Chiesa dei San
+ ti Antonio di Padova e Annibale Maria\n3. Chiesa del Santissimo Corpo e 
+ Sangue di Cristo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-20@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271120T090000
+DTEND;TZID=Europe/Rome:20271120T114500
+SUMMARY:⛪ Rund um Santa Sabina all'Aventino · 🟠 Gran Giro
+DESCRIPTION:1. Basilica di Santa Sabina all'Aventino\n2. Chiesa di San Vi
+ ncenzo de Paoli all'Aventino\n3. Chiesa di Santa Maria in Cosmedin\n4. B
+ asilica di Sant'Anastasia al Palatino\n5. San Giorgio in Velabro\n6. Chi
+ esa di San Giovanni Battista Decollato\n7. Chiesa di Sant’Eligio dei F
+ errari\n8. Chiesa di Sant’Omobono
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-24@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271124T170000
+DTEND;TZID=Europe/Rome:20271124T180000
+SUMMARY:⛪ Monti (1) · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di San Francesco di Paola ai Monti\n2. Santa Maria 
+ della neve al Colosseo\n3. Basilica di Santa Francesca Romana
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-11-27@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271127T090000
+DTEND;TZID=Europe/Rome:20271127T111500
+SUMMARY:⛪ Monte Mario Alto · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Maria Immacolata a Grottarossa\n2. Chiesa 
+ di Santa Rosa da Viterbo\n3. Chiesa di San Filippo Apostolo\n4. Chiesa d
+ i Sant'Andrea Apostolo\n5. Chiesa di Nostra Signora di Guadalupe a Monte
+  Mario\n6. Santa Faustina\n7. Basilica di Santa Sofia\n8. Chiesa di Sant
+ a Maria di Nazareth
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-12-01@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271201T170000
+DTEND;TZID=Europe/Rome:20271201T174500
+SUMMARY:⛪ Tor De' Schiavi (1) · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria Madre della Misericordia\n2. Chiesa di Santa M
+ aria Mediatrice
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-12-04@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271204T090000
+DTEND;TZID=Europe/Rome:20271204T113000
+SUMMARY:⛪ Rund um Domine Quo Vadis · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa del Santissimo Nome di Maria\n2. Chiesa del Domine 
+ Quo Vadis\n3. Chiesa di Santa Francesca Romana\n4. Santa Domitilla\n5. C
+ hiesa di San Tarcisio\n6. Basilica di San Sebastiano fuori le mura
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-12-11@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271211T090000
+DTEND;TZID=Europe/Rome:20271211T104500
+SUMMARY:⛪ Selva Nera · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Rita\n2. Fraternita San Carlo Borromeo\n3.
+  Chiesa di Santa Gemma Galgani\n4. Chiesa di Santa Maria\n5. Chiesa dei 
+ Santi Martiri di Selva Candida\n6. Parrocchia Santa Maddalena di Canossa
+ \n7. San Bartolomeo Apostolo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-12-12@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271212T160000
+DTEND;TZID=Europe/Rome:20271212T181500
+SUMMARY:⛪ Stagni di Ostia · 🚗 Ausflug
+DESCRIPTION:1. Chiesa Santa Maria Regina Pacis\n2. Chiesa di Santa Maria 
+ Stella Maris\n3. Chiesa di San Nicola di Bari a Lido di Ostia\n4. Chiesa
+  di San Nicola al Villaggio dei Pescatori\n5. Chiesa di Sant'Agostino Ve
+ scovo\n6. Chiesa di San Timoteo a Casal Palocco\n7. Chiesa di San Carlo 
+ da Sezze\n8. Chiesa di Santa Melania Juniore
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-12-15@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271215T170000
+DTEND;TZID=Europe/Rome:20271215T180000
+SUMMARY:⛪ Rund um Santa Maria in Aracoeli · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di San Giuseppe dei Falegnami al Foro Romano\n2. Sa
+ nta Maria in Aracoeli\n3. Chiesa di Santa Maria Annunziata
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2027-12-18@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20271218T090000
+DTEND;TZID=Europe/Rome:20271218T120000
+SUMMARY:⛪ Rund um San Clemente al Laterano · 🔴 Maratona
+DESCRIPTION:1. Chiesa di Sant'Anna al Laterano\n2. Basilica di San Clemen
+ te al Laterano\n3. Basilica dei Santi Quattro Coronati\n4. Basilica di S
+ anto Stefano Rotondo\n5. Chiesa di Santa Maria in Dominica alla Navicell
+ a\n6. Chiesa di San Tommaso in Formis all’Arco di Dolabella\n7. Basili
+ ca dei Santi Giovanni e Paolo\n8. Chiesa di San Gregorio al Celio\n9. Sa
+ nta Maria in Tempulo\n10. Chiesa dei Santi Nereo e Achilleo\n11. Basilic
+ a di San Sisto Vecchio\n12. Chiesa di San Cesareo de Appia
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-01-12@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280112T170000
+DTEND;TZID=Europe/Rome:20280112T180000
+SUMMARY:⛪ Casilino 23 · 🟢 Piccolina
+DESCRIPTION:1. Chiesa della Sacra Famiglia di Nazareth\n2. Chiesa Santa M
+ aria Assunta\n3. Chiesa di San Gerardo Maiella
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-01-15@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280115T090000
+DTEND;TZID=Europe/Rome:20280115T113000
+SUMMARY:⛪ Aventin (2) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Sant'Anselmo all'Aventino\n2. Chiesa Apostolica\
+ n3. Evangelica\n4. Chiesa di Santa Maria Liberatrice\n5. Chiesa di San C
+ osimato\n6. Santi Quaranta e San Pasquale Baylon\n7. Chiesa dei Santi Ma
+ ria e Gallicano\n8. Chiesa di Santa Maria dell'Orto
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-01-19@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280119T170000
+DTEND;TZID=Europe/Rome:20280119T180000
+SUMMARY:⛪ Monti (2) · 🟢 Piccolina
+DESCRIPTION:1. Santi Sergio e Bacco in Suburra\n2. Chiesa di San Lorenzo 
+ in Fonte\n3. San Lorenzo in Panisperna
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-01-22@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280122T090000
+DTEND;TZID=Europe/Rome:20280122T114500
+SUMMARY:⛪ Tor Fiscale (2) · 🟠 Gran Giro
+DESCRIPTION:1. San Giovanni Battista de Rossi\n2. Chiesa di San Giuda Tad
+ deo ai Cessati Spiriti\n3. Chiesa di San Gaspare del Bufalo\n4. Chiesa d
+ i San Filippo Neri all’Acquedotto Felice\n5. Chiesa Evangelica Coreana
+  di Roma\n6. Chiesa di Santa Maria del Buon Consiglio\n7. Chiesa di Sant
+ o Stefano Protomartire
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-01-29@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280129T090000
+DTEND;TZID=Europe/Rome:20280129T110000
+SUMMARY:⛪ La Giustiniana · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Nostra Signora di Fatima\n2. Chiesa di Sant'Andr
+ ea Avellino\n3. Chiesa di San Giuliano Martire\n4. Chiesa della Beata Ma
+ ria Vergine Immacolata\n5. Chiesa dell'Immacolata al Casale\n6. Chiesa d
+ ei Santi Cirillio e Metodio\n7. Cattedrale dei Sacri Cuori di Gesù e Ma
+ ria\n8. Diocesi di Porto Santa Rufina - Curia Vescovile
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-01-30@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280130T160000
+DTEND;TZID=Europe/Rome:20280130T180000
+SUMMARY:⛪ Infernetto · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Maria dei Pellegrini e Sant’Aristide\n2.
+  Chiesa di San Tommaso Apostolo\n3. Chiesa di San Corbiniano\n4. Chiesa 
+ di Santa Maria del Soccorso e San Filippo Neri a Castelporziano\n5. Chie
+ sa di Sant’Andrea Apostolo in Castel di Decima\n6. Santa Maria Mater S
+ alvatoris dei Salvatoriani\n7. Chiesa di Gesù Divin Salvatore
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-02-02@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280202T170000
+DTEND;TZID=Europe/Rome:20280202T174500
+SUMMARY:⛪ Rund um San Carlo alle Quattro Fontane · 🟢 Piccolina
+DESCRIPTION:1. Chiesa presbiteriana scozzese di Sant'Andrea\n2. San Carlo
+  alle Quattro Fontane\n3. Santi Gioacchino e Anna alle Quattro Fontane
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-02-05@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280205T090000
+DTEND;TZID=Europe/Rome:20280205T113000
+SUMMARY:⛪ Vecchio Ovile dell'Olgiata · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di San Pancrazio\n2. Chiesa di San Giovanni Battist
+ a a Cesano\n3. San Nicola di Bari\n4. Chiesa di San Sebastiano Martire a
+  Cesano\n5. Sant'Andrea Apostolo\n6. Chiesa di Santa Maria in Celsano\n7
+ . San Filippo Neri all'Olgiata
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-02-09@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280209T170000
+DTEND;TZID=Europe/Rome:20280209T174500
+SUMMARY:⛪ Casal Bruciato · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di Santa Maria del Soccorso\n2. Chiesa di San Miche
+ le Arcangelo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-02-12@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280212T090000
+DTEND;TZID=Europe/Rome:20280212T113000
+SUMMARY:⛪ Kapitol (1) · 🔴 Maratona
+DESCRIPTION:1. Chiesa di Santa Maria ai Monti\n2. San Bernardino in Panis
+ perna\n3. Chiesa di Sant’Agata dei Goti\n4. Chiesa dei Santi Domenico 
+ e Sisto\n5. Chiesa di San Silvestro al Quirinale\n6. Santa Caterina a Ma
+ gnanapoli\n7. Chiesa di San Salvatore ai Monti\n8. Santa Maria del Buon 
+ Consiglio\n9. Chiesa dei Santi Quirico e Giulitta\n10. Santi Cosma e Dam
+ iano\n11. San Lorenzo de’ Speziali in Miranda\n12. Santi Luca e Martin
+ a al Foro Romano
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-02-16@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280216T170000
+DTEND;TZID=Europe/Rome:20280216T174500
+SUMMARY:⛪ Sallustiano · 🟢 Piccolina
+DESCRIPTION:1. Santissimo Redentore e Santa Francesca Saverio Cabrini\n2.
+  ex Chiesa di San Lorenzo da Brindisi\n3. Basilica di Santa Teresa d'Avi
+ la
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-02-19@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280219T090000
+DTEND;TZID=Europe/Rome:20280219T104500
+SUMMARY:⛪ Rund um San Giovanni in Laterano · 🟡 Passeggiata
+DESCRIPTION:1. Basilica di San Giovanni in Laterano\n2. Scala Santa\n3. B
+ asilica di Sant'Antonio da Padova all'Esquilino\n4. Chiesa di Santa Mari
+ a Immacolata all'Esquilino\n5. Chiesa evangelica\n6. Chiesa di Santa Bib
+ iana
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-01@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280301T170000
+DTEND;TZID=Europe/Rome:20280301T180000
+SUMMARY:⛪ Trieste (2) · 🟢 Piccolina
+DESCRIPTION:1. San Ippolito a Villa Massimo\n2. Chiesa di Sant'Orsola\n3.
+  Chiesa di San Francesca Cabrini
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-04@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280304T090000
+DTEND;TZID=Europe/Rome:20280304T120000
+SUMMARY:⛪ Pigneto · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di San Luca Evangelista\n2. La Luce del Mondo\n3. C
+ hiesa di San Leone I\n4. Chiesa di Sant'Elena\n5. Chiesa di Santa Giacin
+ ta\n6. Chiesa dei Santi Fabiano e Venanzio\n7. Chiesa Cristiana Evangeli
+ ca\n8. Basilica di Santa Maria Ausiliatrice
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-11@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280311T090000
+DTEND;TZID=Europe/Rome:20280311T104500
+SUMMARY:⛪ Monte dell'Ara-Valle Santa · 🚗 Ausflug
+DESCRIPTION:1. Chiesa dei Santi Pietro e Paolo\n2. Chiesa dei Santi Mario
+  e Marta\n3. Chiesa di Santa Maria di Loreto\n4. Chiesa dei Santi Mario\
+ , Marta\, Audiface e Abaco\n5. Chiesa dello Spirito Santo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-12@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280312T160000
+DTEND;TZID=Europe/Rome:20280312T180000
+SUMMARY:⛪ Rund um Santi Pietro e Paolo · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di San Giovanni Evangelista a Spinaceto\n2. Chiesa 
+ di Santa Maria della Consolazione a Tre Pini Poggio dei Fiori\n3. Chiesa
+  di San Giovanni XXIII\n4. Chiesa di Santa Maria Mater Ecclesia\n5. Chie
+ sa di Santa Maria del Carmelo\n6. Chiesa di San Giovanni Battista de La 
+ Salle\n7. Chiesa di Santa Maria Stella dell’Evangelizzazione\n8. Basil
+ ica parrocchiale dei Santi Pietro e Paolo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-15@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280315T170000
+DTEND;TZID=Europe/Rome:20280315T181500
+SUMMARY:⛪ Rund um Santa Maria della Concezione dei Cappuccini · 🟢 P
+ iccolina
+DESCRIPTION:1. San Basilio agli Orti Sallustiani\n2. Chiesa di Santa Mari
+ a della Concezione dei Cappuccini\n3. Sant’Ildefonso in Via Sistina\n4
+ . Chiesa di San Giuseppe a Capo le Case
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-18@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280318T090000
+DTEND;TZID=Europe/Rome:20280318T113000
+SUMMARY:⛪ Rund um Sacro Cuore del Suffragio · 🔴 Maratona
+DESCRIPTION:1. Santa Maria d'Itria\n2. Basilica di Sant'Andrea delle Frat
+ te\n3. Chiesa di San Silvestro in Capite\n4. Basilica di San Lorenzo in 
+ Lucina\n5. Rome Baptist Church\n6. Chiesa della Santissima Trinità degl
+ i Spagnoli\n7. Basilica dei Santi Ambrogio e Carlo al Corso\n8. Chiesa d
+ i San Rocco all'Augusteo\n9. Chiesa di San Girolamo dei Croati\n10. San 
+ Gregorio dei Muratori\n11. Sacro Cuore del Suffragio\n12. Chiesa Evangel
+ ica Valdese
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-22@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280322T170000
+DTEND;TZID=Europe/Rome:20280322T174500
+SUMMARY:⛪ Quartiere XVI Monte Sacro · 🟢 Piccolina
+DESCRIPTION:1. Chiesa di San Clemente\n2. Chiesa di San Frumenzio ai Prat
+ i Fiscali
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-25@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280325T090000
+DTEND;TZID=Europe/Rome:20280325T104500
+SUMMARY:⛪ Torpignattara · 🟡 Passeggiata
+DESCRIPTION:1. Chiesa di San Barnaba\n2. Chiesa di Santa Giulia Billiart\
+ n3. Chiesa Pentecostale Dio è Amore\n4. Chiesa di San Giuseppe Cafasso\
+ n5. Chiesa Apostolica\n6. Chiesa dei Santi Marcellino e Pietro ad Duas L
+ auros
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-03-29@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280329T170000
+DTEND;TZID=Europe/Rome:20280329T174500
+SUMMARY:⛪ Campo Marzio · 🟢 Piccolina
+DESCRIPTION:1. Santissimi Nomi di Gesù e Maria in Via Lata\n2. San Giaco
+ mo in Augusta\n3. Santa Maria Porta Paradisi
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-01@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280401T090000
+DTEND;TZID=Europe/Rome:20280401T111500
+SUMMARY:⛪ Rund um San Pietro in Vincoli · 🟠 Gran Giro
+DESCRIPTION:1. Basilica di San Pietro in Vincoli\n2. Chiesa dei Santi Gio
+ acchino e Anna ai Monti\n3. Chiesa di Santa Lucia in Selci\n4. Chiesa di
+  San Giuseppe di Cluny\n5. Basilica di San Martino ai Monti\n6. Basilica
+  di Santa Prassede\n7. Basilica di Santa Maria Maggiore\n8. Chiesa di Sa
+ nt'Antonio Abate all'Esquilino
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-08@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280408T090000
+DTEND;TZID=Europe/Rome:20280408T113000
+SUMMARY:⛪ Casal Lumbroso · 🚗 Ausflug
+DESCRIPTION:1. Chiesa dei Santi Marco Evangelista e Pio X\n2. Chiesa di S
+ an Rocco a Malagrotta\n3. Chiesa della Madonna di Fatima\n4. Chiesa del 
+ Corpus Domini a Massimina\n5. Chiesa di Santa Maria Goretti\n6. Chiesa d
+ i Santa Maria Nuova\n7. Chiesa dei Santi Martiri Coreani\n8. Parrocchia 
+ San Paolo della Croce\n9. Chiesa di Santa Maria del Rosario ai Martiri P
+ ortuensi
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-09@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280409T160000
+DTEND;TZID=Europe/Rome:20280409T180000
+SUMMARY:⛪ Fonte Meravigliosa (2) · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di San Gregorio Barbarigo\n2. Chiesa di Santa Maria
+  Immacolata\n3. Parrocchia San Vigilio\n4. Chiesa dell'Annunziatella\n5.
+  Chiesa della Santissima Annunziata a Via Ardeatina\n6. Chiesa di Santa 
+ Giovanna Antida Thouret\n7. Sant’Anselmo alla Cecchignola\n8. Chiesa d
+ i San Gabriele Arcangelo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-19@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280419T170000
+DTEND;TZID=Europe/Rome:20280419T180000
+SUMMARY:⛪ Rund um Sant'Agnese fuori le mura · 🟢 Piccolina
+DESCRIPTION:1. Basilica di Sant'Agnese fuori le mura\n2. Mausoleo di Cost
+ anza\n3. San Giuda Taddeo
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-22@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280422T090000
+DTEND;TZID=Europe/Rome:20280422T111500
+SUMMARY:⛪ Casal Bernocchi · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di Santa Maria del Rosario di Pompei alla Magliana\
+ n2. Chiesa del Sacro Cuore di Gesù agonizzante\n3. Chiesa di San Pio da
+  Pietrelcina\n4. Chiesa di San Pier Damiani\n5. Chiesa di Santa Maria de
+ l Ponte e San Giuseppe\n6. Chiesa di San Maurizio martire ad Acilia\n7. 
+ Chiesa di San Leonardo da Porto Maurizio\n8. Chiesa di San Giorgio in Ac
+ ilia
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-26@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280426T170000
+DTEND;TZID=Europe/Rome:20280426T180000
+SUMMARY:⛪ Rund um Santa Maria del Popolo · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria in Montesanto\n2. Basilica di Santa Maria del 
+ Popolo\n3. Chiesa di Santa Maria Immacolata a Villa Borghese
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-04-29@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280429T090000
+DTEND;TZID=Europe/Rome:20280429T120000
+SUMMARY:⛪ Tor De' Schiavi (2) · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Sant'Ireneo\n2. Chiesa del Santissimo Sacramento
+  a Tor de' Schiavi\n3. Chiesa di Santa Maria Addolorata\n4. Chiesa di Sa
+ nt'Agapito\n5. Chiesa di San Giovanni Battista in Collatino\n6. Chiesa d
+ i Santa Maria della Visitazione\n7. Gesù di Nazareth
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-05-03@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280503T170000
+DTEND;TZID=Europe/Rome:20280503T174500
+SUMMARY:⛪ Parioli · 🟢 Piccolina
+DESCRIPTION:1. Basilica del Sacro Cuore Immacolato di Maria\n2. Santa Mar
+ ia della Pace
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-05-06@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280506T090000
+DTEND;TZID=Europe/Rome:20280506T111500
+SUMMARY:⛪ Kapitol (2) · 🟠 Gran Giro
+DESCRIPTION:1. San Sebastiano al Palatino\n2. Chiesa di San Bonaventura\n
+ 3. Santa Maria Antiqua\n4. San Teodoro al Palatino\n5. Santa Maria della
+  Consolazione al Foro Romano\n6. Sala Santa Rita\n7. Sant’Angelo in Pe
+ scheria\n8. Santa Maria in Portico in Campitelli
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-05-13@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280513T090000
+DTEND;TZID=Europe/Rome:20280513T110000
+SUMMARY:⛪ Ponte Galeria · 🚗 Ausflug
+DESCRIPTION:1. Chiesa di San Francesco d'Assisi ad Acilia\n2. Chiesa dei 
+ Santi Cirillo e Metodio\n3. Chiesa di Santa Maria Regina dei Martiri\n4.
+  Chiesa di Santa Maria Madre della Divina Grazia\n5. Chiesa di San Paolo
+  VI\n6. Chiesa dell'Immacolata Concezione
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-05-14@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280514T160000
+DTEND;TZID=Europe/Rome:20280514T190000
+SUMMARY:⛪ Rund um Santuario della Madonna del Divino Amore · 🚗 Ausf
+ lug
+DESCRIPTION:1. Chiesa dei SS Domenico e Sisto\n2. Chiesa di San Carlo Bor
+ romeo\n3. Chiesa di Santa Maria Assunta e San Michele a Castel Romano\n4
+ . Santa Serena\n5. Chiesa di San Romualdo Abate\n6. Santuario della Mado
+ nna del Divino Amore\n7. Chiesa della Santa Famiglia\n8. Chiesa di Santa
+  Teresa d'Avila
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-05-17@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280517T170000
+DTEND;TZID=Europe/Rome:20280517T183000
+SUMMARY:⛪ Prati · 🟢 Piccolina
+DESCRIPTION:1. Santa Maria Regina Apostolorum\n2. Chiesa di San Gioacchin
+ o in Prati\n3. Unione Italiana delle Chiese Cristiane Avventiste del Set
+ timo Giorno\n4. Chiesa di Santa Maria dei Miracoli
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-2028-05-20@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;TZID=Europe/Rome:20280520T090000
+DTEND;TZID=Europe/Rome:20280520T120000
+SUMMARY:⛪ Rund um San Lorenzo fuori le Mura · 🟠 Gran Giro
+DESCRIPTION:1. Chiesa di Sant'Atanasio a Via Tiburtina\n2. Chiesa di San 
+ Romano martire\n3. Chiesa di San Giuseppe Artigiano (Roma)\n4. Chiesa di
+  Santa Maria Consolatrice\n5. Santa Maria della Misericordia\n6. Basilic
+ a di San Lorenzo fuori le Mura\n7. Tempio Evangelici
+END:VEVENT
+BEGIN:VEVENT
+UID:kirche-finale@capodanno
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:🏆 Giro delle Sette Chiese
+END:VEVENT
+END:VCALENDAR

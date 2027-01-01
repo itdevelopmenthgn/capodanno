@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Alle Kirchen Roms – der Fahrplan</title>
+  <meta name="description" content="Fahrplan zu allen Kirchen Roms bis Sommer 2028">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><link rel="stylesheet" href="style.css?v=5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎆%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar"><div class="wrap">
+    <a class="logo" href="index.html">🎆 Buon anno, <span>Annika!</span></a>
+    <nav class="nav" aria-label="Hauptmenü"><a href="index.html">Start</a><a href="zeitplan.html">Tagesplan</a><a href="silvester.html">Silvester &amp; Neujahr</a><a href="orte.html">Orte</a><a href="juwelen.html">💎 Juwelen</a><a href="kirchen.html" aria-current="page">⛪ Kirchen</a><a href="karte.html">Karte</a><a href="unterwegs.html">Unterwegs</a></nav>
+  </div></header>
+  <div class="awning" aria-hidden="true"></div>
+  <main class="wrap">
+<div class="hero"><p class="kicker">Das Projekt für Verrückte</p><h1>Alle Kirchen Roms</h1>
+<p class="lead">685 Kirchen in 119 Touren, vom 13. Januar 2027 bis Anfang Juni 2028. Mal drei nach Feierabend, mal zwölf an einem Samstag. Jede Kirche kommt genau einmal vor.</p>
+<div class="card sun"><p class="countdown" id="k-zahl">0 von 685 Kirchen</p><div class="kbar"><span id="k-balken"></span></div><p id="k-soll" class="muted"></p></div>
+<p><a class="btn small primary" href="#plan">🗓 Zum Fahrplan</a> <a class="btn small" href="#regeln">📏 Spielregeln</a> <a class="btn small" href="#finale">🏆 Finale</a> <a class="btn small" href="annika-kirchen.ics">📅 Touren in den Kalender</a></p></div>
+<section><h2>👉 Als Nächstes</h2><div id="k-next"></div></section>
+<section><h2>🌡️ Wie viel Kirche darf es sein?</h2><div class="grid">
+<div class="card pino"><h3>🟢 Piccolina</h3><p>2–4 Kirchen, ca. 1 Stunde. Mittwochs ab 17 Uhr, wenn die Kirchen wieder offen sind. <strong>46-mal</strong></p></div>
+<div class="card sun"><h3>🟡 Passeggiata</h3><p>Bis 6 Kirchen, ein Spaziergang mit Kaffeepause. <strong>15-mal</strong></p></div>
+<div class="card tiber"><h3>🟠 Gran Giro</h3><p>7–9 Kirchen, ein Vormittag. <strong>25-mal</strong></p></div>
+<div class="card terra"><h3>🔴 Maratona</h3><p>12 Kirchen an einem Vormittag in der Altstadt, nur in kühlen Monaten. <strong>6-mal</strong></p></div>
+<div class="card"><h3>🚗 Ausflug</h3><p>Die weiten Außenbezirke, am besten zu zweit mit Auto oder Roller. <strong>27-mal</strong></p></div>
+<div class="card"><h3>🃏 Joker & Pausen</h3><p>5 Joker-Wochen zum Nachholen. Frei sind Ostern, fast der ganze August und Weihnachten.</p></div></div></section>
+<section id="regeln"><h2>📏 Spielregeln</h2><ul><li><strong>Öffnungszeiten:</strong> Viele Kirchen sind nur ca. 8–12 und 16–19 Uhr offen, kleine oft nur zur Messe. Die Zeiten in den Listen stammen aus OpenStreetMap und können veraltet sein.</li><li><strong>Zu?</strong> Von außen anschauen zählt als besucht. Wer es streng mag, kommt in der Joker-Woche wieder.</li><li><strong>Messe?</strong> Leise hinten setzen oder draußen warten. Nicht herumlaufen und nicht fotografieren.</li><li><strong>Dabei haben:</strong> Tuch für die Schultern, 50-Cent-Stücke fürs Licht, Wasserflasche.</li><li><strong>Tauschen erlaubt:</strong> Bei Regen oder Hitze einfach eine andere Tour vorziehen.</li></ul><aside class="lupa"><span class="ico" aria-hidden="true">🐺</span><div><b>Lupa sagt:</b><p>Ich habe schon Tempel gezählt, bevor es Kirchen gab. Mein Tipp: nach jeder dritten ein Gelato.</p></div></aside></section>
+<section id="plan"><h2>🗓 Der Fahrplan</h2><p class="map-tools"><button type="button" class="btn small" data-f="alle" aria-pressed="true">Alle</button> <button type="button" class="btn small" data-f="offen" aria-pressed="false">Noch offen</button> <button type="button" class="btn small" data-f="mini" aria-pressed="false">🟢 Piccolina</button> <button type="button" class="btn small" data-f="spazier" aria-pressed="false">🟡 Passeggiata</button> <button type="button" class="btn small" data-f="giro" aria-pressed="false">🟠 Gran Giro</button> <button type="button" class="btn small" data-f="maratona" aria-pressed="false">🔴 Maratona</button> <button type="button" class="btn small" data-f="ausflug" aria-pressed="false">🚗 Ausflug</button> </p><p><label for="k-suche"><strong>🔎 Wann kommt welche Kirche?</strong></label><br><input id="k-suche" class="ksuche" type="search" placeholder="z. B. Clemente" autocomplete="off"></p><div id="k-treffer"></div><div id="k-liste"></div><noscript><p>Für den Fahrplan bitte JavaScript einschalten oder den <a href="annika-kirchen.ics">Kalender</a> laden.</p></noscript></section>
+<section><h2>📅 Besondere Tage</h2><div class="card"><table class="mtable"><tr><th>Tag</th><th>Warum</th></tr>
+<tr><td>21. Januar</td><td><strong>Sant’Agnese fuori le mura:</strong> Am Tag der heiligen Agnes werden traditionell zwei Lämmer gesegnet.</td></tr>
+<tr><td>10.2.–27.3.2027 und 1.3.–15.4.2028</td><td><strong>Stationskirchen:</strong> In der Fastenzeit ist jeden Tag eine andere alte Kirche dran. Gute Gelegenheit für Kirchen, die sonst oft zu sind.</td></tr>
+<tr><td>16.5.2027 und 4.6.2028</td><td><strong>Pantheon an Pfingsten:</strong> Nach der Messe regnet es traditionell Rosenblätter durch das Loch im Dach.</td></tr>
+<tr><td>29. Juni</td><td><strong>Peter und Paul:</strong> Roms Stadtfeiertag.</td></tr></table><p class="hint">Uhrzeiten bitte jeweils vorher prüfen.</p></div></section>
+<section id="finale"><h2>🏆 Das Finale: Giro delle Sette Chiese</h2><p>Am <strong>Samstag, 3. Juni 2028</strong>, kommt die Krönung: die alte Wallfahrt zu den sieben großen Pilgerkirchen, die Filippo Neri im 16. Jahrhundert beliebt gemacht hat. Gut <strong>20 Kilometer</strong> zu Fuß, also früh losgehen oder auf zwei Tage verteilen. Du kennst dann alle sieben schon, es ist deine Abschiedsrunde.</p><ol><li>San Pietro</li><li>San Paolo fuori le mura</li><li>San Sebastiano</li><li>San Giovanni in Laterano</li><li>Santa Croce in Gerusalemme</li><li>San Lorenzo fuori le mura</li><li>Santa Maria Maggiore</li></ol><p>Und am nächsten Tag ist <strong>Pfingsten</strong>: Mit etwas Glück stehst du im Pantheon unter dem Rosenregen. Einen schöneren Schluss gibt es nicht.</p></section>
+<section><h2>⭐ Bonus: Kapellen und Oratorien</h2><details class="kmonat"><summary><strong>71 Kapellen für Fortgeschrittene</strong></summary><p class="hint">Viele gehören zu Klöstern, Schulen oder zum Vatikan und sind nicht öffentlich. Sie zählen nicht zu den 685.</p><ul class="todo kliste" id="k-bonus"></ul></details></section>
+<section><h2>🔍 Wirklich alle?</h2><p>Eine amtliche Liste gibt es nicht. Grundlage sind alle christlichen Kirchen mit Namen, die am 1.1.2027 in <a href='https://www.openstreetmap.org/' rel='noopener'>OpenStreetMap</a> im Stadtgebiet und im Vatikan eingetragen waren, auch orthodoxe, evangelische und andere. Zwei fehlende habe ich nachgetragen. 106 Orte ohne Namen fehlen. Einzelne Einträge können falsch, geschlossen oder doppelt sein.</p><p>Der Plan endet Anfang Juni 2028, weil in Italien dann meist die Sommerferien beginnen. Die genauen Ferientermine bitte prüfen.</p><p class="hint storage-hint">Häkchen werden nur in diesem Browser auf diesem Gerät gespeichert. Daten: © OpenStreetMap-Mitwirkende (ODbL).</p></section>
+  </main>
+  <footer class="foot wrap"><span class="hand">Mit Liebe und zu viel Gelato geplant.</span>
+  Rom · 23.12.2027–6.1.2028 · Stand der Recherche: Dezember 2026. Zeiten, Preise und Programme sind Richtwerte, bitte kurz vorher prüfen.</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="kirchen-daten.js?v=5"></script><script src="kirchen.js?v=5"></script>
+  <script src="site.js?v=5"></script>
+</body>
+</html>
